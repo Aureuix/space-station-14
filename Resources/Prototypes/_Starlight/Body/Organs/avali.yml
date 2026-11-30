@@ -85,7 +85,7 @@
     removeEmpty: true
     solutionOnBody: false
     solution: "Lung"
-    metabolizerTypes: [ Resomi, Human ] #They get both so they can still breathe oxygen without us needing to add Resomi everywhere Human is listed
+    metabolizerTypes: [ Avali, Human ] # SpL
     groups:
     - id: Gas
       rateModifier: 100.0

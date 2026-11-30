@@ -17,3 +17,8 @@
   id: bloodgold
   flavorType: Complex
   description: flavor-complex-bloodgold
+
+- type: flavor
+  id: crunchy
+  flavorType: Base
+  description: flavor-base-crunchy

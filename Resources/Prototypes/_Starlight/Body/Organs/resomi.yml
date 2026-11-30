@@ -25,7 +25,7 @@
   components:
   - type: Metabolizer
     maxReagents: 2
-    metabolizerTypes: [Resomi]
+    metabolizerTypes: [ Resomi ]
     groups:
     - id: Medicine
     - id: Poison
@@ -65,6 +65,14 @@
   suffix: Resomi
   description: "The lungs of a Resomi."
   components:
+  - type: Metabolizer # SpL
+    removeEmpty: true
+    solutionOnBody: false
+    solution: "Lung"
+    metabolizerTypes: [ Resomi, Human ]
+    groups:
+    - id: Gas
+      rateModifier: 100.0
   - type: Sprite
     sprite: _Starlight/Mobs/Species/Resomi/organs.rsi
     layers:
