@@ -44,8 +44,26 @@ public sealed class PassiveDamageSystem : EntitySystem
             // Damage them
             foreach (var allowedState in comp.AllowedStates)
             {
-                if(allowedState == mobState.CurrentState)
+                if (allowedState == mobState.CurrentState)
+                {
                     _damageable.ChangeDamage((uid, damage), comp.Damage, true, false);
+                    if (comp.Damage.DamageGroups is not null)
+                    {
+                        // SpL Start
+                        foreach (var (group, amount) in comp.Damage.DamageGroups)
+                        {
+                            if (amount < 0)
+                            {
+                                _damageable.HealEvenly(uid, amount, group);
+                            }
+                            else
+                            {
+                                _damageable.DamageEvenly(uid, amount, group);
+                            }
+                        }
+                        // SpL End
+                    }
+                }
             }
         }
     }

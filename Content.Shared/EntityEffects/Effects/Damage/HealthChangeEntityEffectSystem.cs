@@ -30,6 +30,7 @@ public sealed partial class HealthChangeEntityEffectSystem : EntityEffectSystem<
                 args.Effect.IgnoreResistances,
                 interruptsDoAfters: false);
 
+        // SpL Start
         if (args.Effect.Damage.DamageGroups is not null)
         {
             foreach (var (group, amount) in args.Effect.Damage.DamageGroups)
@@ -44,6 +45,7 @@ public sealed partial class HealthChangeEntityEffectSystem : EntityEffectSystem<
                 }
             }
         }
+        // SpL End
     }
 }
 
@@ -101,6 +103,7 @@ public sealed partial class HealthChange : EntityEffectBase<HealthChange>
                 ));
         }
 
+        // SpL Start
         foreach (var (group, amount) in Damage.DamageGroups)
         {
             var sign = FixedPoint2.Sign(amount);
@@ -126,6 +129,7 @@ public sealed partial class HealthChange : EntityEffectBase<HealthChange>
                     ("deltasign", sign)
                 ));
         }
+        // SpL End
 
         var healsordeals = heals ? (deals ? "both" : "heals") : (deals ? "deals" : "none");
 
