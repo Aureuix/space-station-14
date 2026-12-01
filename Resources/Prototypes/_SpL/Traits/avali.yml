@@ -16,7 +16,7 @@
               Heat: 2
               Cold: 2
             groups:
-              Brute: 1 # SpL
+              Brute: 2 # SpL
           bleedHealPerUpdate: 1.0
           critHealingModifier: 0.5
           stasisDamageReduction: 1 # SpL
