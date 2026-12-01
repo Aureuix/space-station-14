@@ -16,10 +16,10 @@
               Heat: 2
               Cold: 2
             groups:
-              Brute: 6
+              Brute: 2 # SpL
           bleedHealPerUpdate: 1.0
           critHealingModifier: 0.5
-          stasisDamageReduction: 0.7
+          stasisDamageReduction: 1 # SpL
   requirements:
     - !type:SpeciesRequirement
       species:
@@ -41,7 +41,7 @@
           damageCap: 50 # Explicitly cannot help with severe injury
           damage:
             groups:
-              Brute: -1
+              Brute: -0.33 # SpL
             types:
               Poison: -0.1
               Heat: -0.25

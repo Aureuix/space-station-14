@@ -50,6 +50,16 @@ public sealed class StasisSystem : SharedStasisSystem
 
             _damageable.TryChangeDamage(uid, modifier * comp.HealingPerUpdate, true, origin: uid);
 
+            // SpL Start
+            if (comp.HealingPerUpdate.DamageGroups is not null)
+            {
+                foreach (var (group, amount) in comp.HealingPerUpdate.DamageGroups)
+                {
+                    _damageable.HealEvenly(uid, modifier * amount, group);
+                }
+            }
+            // SpL End
+
             _bloodstream.TryModifyBleedAmount(uid, modifier * comp.BleedHealPerUpdate);
 
             comp.NextHeal += comp.UpdateInterval;
