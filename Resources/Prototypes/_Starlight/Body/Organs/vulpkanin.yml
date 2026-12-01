@@ -6,4 +6,5 @@
   description: "A disgustingly hyperactive pump designed to keep things animate."
   components:
     - type: Metabolizer
-      updateInterval: 0.8
+      updateInterval: 0.8 # SpL
+      metabolizerTypes: [ Animal ] # SpL

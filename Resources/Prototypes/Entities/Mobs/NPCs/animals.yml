@@ -443,8 +443,8 @@
   - type: Edible
   - type: FlavorProfile
     flavors:
-    - horrible
-    - terrible
+    - crunchy # SpL
+    - bitter # SpL
     - chewy
   - type: Hunger
     baseDecayRate: 0.25
@@ -456,6 +456,8 @@
         reagents:
         - ReagentId: Slime
           Quantity: 5
+        - ReagentId: UncookedAnimalProteins # SpL
+          Quantity: 1
   - type: Butcherable
     spawned:
     - id: FoodMeatSlime
@@ -466,6 +468,8 @@
     tags:
     - Trash
     - VimPilot
+    - ReptilianFood # SpL
+    - AvianFood # SpL
   - type: Destructible
     thresholds:
     - trigger:
@@ -903,6 +907,8 @@
         reagents:
         - ReagentId: UncookedAnimalProteins
           Quantity: 1
+        - ReagentId: Slime # SpL
+          Quantity: 1
   - type: Butcherable
     spawned:
     - id: null # Should give nothing when you butcher it so we set the item id it needs to spawn to null
@@ -911,6 +917,8 @@
   - type: Tag
     tags:
     - Trash
+    - ReptilianFood # SpL
+    - AvianFood # SpL
   - type: Bloodstream
     bloodReferenceSolution:
       reagents:
@@ -928,6 +936,11 @@
       - !type:GibBehavior
         recursive: false
   - type: ZombieImmune
+  - type: Edible  # SpL
+  - type: FlavorProfile  # SpL
+    flavors:
+    - bitter
+    - bluecuracao
 
 - type: entity
   name: cow
