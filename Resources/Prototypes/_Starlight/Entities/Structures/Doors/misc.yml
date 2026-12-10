@@ -16,7 +16,6 @@
           layer:
             - AirlockLayer
     - type: Sprite
-      snapCardinals: true
       sprite: Structures/Decoration/Curtains/hospital.rsi
       color: "#795382"
       layers:

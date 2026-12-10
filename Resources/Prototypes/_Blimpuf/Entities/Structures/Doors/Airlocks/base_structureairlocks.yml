@@ -6,7 +6,6 @@
   components:
   - type: Sprite
     sprite: _Blimpuf/Structures/Doors/Airlocks/plastitanium.rsi
-    snapCardinals: true
     layers:
     - state: closed
       map: ["enum.DoorVisualLayers.Base"]

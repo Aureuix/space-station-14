@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Created by Chrysopoeia from sprites made by Conflee for Starlight, based on sprites taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/c67c5213507a19e10e252ef2898d94354c0709bf/icons/obj/structures/props/platforms.dmi",
+  "size": {
+    "x": 64,
+    "y": 64
+  },
+  "states": [
+    {
+      "name": "platform_diagonal",
+      "directions": 4
+    },
+    {
+      "name": "platform_diagonal_dark",
+      "directions": 4
+    }
+  ]
+}
