@@ -2,7 +2,7 @@
   id: Blank
 
 - type: parallax
-  id: Default
+  id: Nullscar # SpL- we don't have a set default at this stage, so nullscar should be used if reverting from seasonal
   layers:
     - texture:
         !type:ImageParallaxTextureSource

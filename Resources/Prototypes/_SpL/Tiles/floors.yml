@@ -33,3 +33,13 @@
     collection: FootstepFloor
   itemDrop: FloorTileItemSteel
   heatCapacity: 10000
+  
+- type: tile
+  id: FloorAstroSnowDug
+  name: tiles-astro-snow-dug
+  parent: FloorSnowDug
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  itemDrop: FloorTileItemSteel
+  weather: false

@@ -30,7 +30,7 @@
   layersLQUseHQ: false
 
 - type: parallax
-  id: AxiomaParallax
+  id: Default # AxiomaParallax # SpL- this is to be reverted after christmas- solely here for cc shenaniganery
   layers:
     - texture:
         !type:ImageParallaxTextureSource
