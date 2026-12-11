@@ -35,6 +35,7 @@
   parent: DrinkWaterBottleFull
   id: DrinkWaterBottleEmpty
   name: water bottle
+  suffix: empty
   description: Simple clean water of unknown origin. You think that maybe you dont want to know it.
   components:
   - type: SolutionContainerManager

@@ -1,0 +1,85 @@
+- type: entity
+  parent: CMPlatformBase
+  id: CMPlatformDiagonal
+  name: platform
+  suffix: Steel, Diagonal
+  description: A raised surface. Wait, that's illegal!
+  placement:
+    mode: SnapgridCenter
+    snap:
+      - Wall
+  components:
+    - type: Physics
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape:
+            !type:PolygonShape
+              vertices:
+              - "-0.6,-0.4"
+              - "0.4,0.6"
+              - "-0.4,-0.6"
+          density: 1000
+          mask:
+            - TableMask
+          layer:
+            - TableLayer
+        fix2:
+          shape:
+            !type:PolygonShape
+              vertices:
+              - "0.4,0.6"
+              - "0.6,0.4"
+              - "-0.4,-0.6"
+          density: 1000
+          mask:
+            - TableMask
+          layer:
+            - TableLayer
+    - type: Sprite
+      sprite: _KB/Structures/platforms.rsi
+      state: platform_diagonal
+    - type: Climbable
+
+- type: entity
+  parent: CMPlatformBase
+  id: CMPlatformDiagonalDark
+  name: platform
+  suffix: Dark, Diagonal
+  description: A raised surface. Wait, that's illegal!
+  placement:
+    mode: SnapgridCenter
+    snap:
+      - Wall
+  components:
+    - type: Physics
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape:
+            !type:PolygonShape
+              vertices:
+              - "-0.6,-0.4"
+              - "0.4,0.6"
+              - "-0.4,-0.6"
+          density: 1000
+          mask:
+            - TableMask
+          layer:
+            - TableLayer
+        fix2:
+          shape:
+            !type:PolygonShape
+              vertices:
+              - "0.4,0.6"
+              - "0.6,0.4"
+              - "-0.4,-0.6"
+          density: 1000
+          mask:
+            - TableMask
+          layer:
+            - TableLayer
+    - type: Sprite
+      sprite: _KB/Structures/platforms.rsi
+      state: platform_diagonal_dark
+    - type: Climbable

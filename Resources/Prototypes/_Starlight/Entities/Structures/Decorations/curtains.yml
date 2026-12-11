@@ -6,7 +6,6 @@
   description: Contains less than 1% mercury.
   components:
   - type: Sprite
-    snapCardinals: true
     sprite: _Starlight/Structures/Furniture/blinds.rsi
     layers:
     - state: closed

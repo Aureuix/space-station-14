@@ -1,0 +1,14 @@
+- type: parallax
+  id: Ground
+  layers:
+    - texture:
+        !type:ImageParallaxTextureSource
+        path: "/Textures/Parallaxes/land.png"
+      slowness: 0.2
+      scale: "1, 1"
+    - texture:
+        !type:ImageParallaxTextureSource
+        path: "/Textures/Parallaxes/noise.png"
+      slowness: 0.1
+      scale: "1, 1"
+      scrolling: "0.1, -0.05"
