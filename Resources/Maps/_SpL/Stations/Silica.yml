@@ -86,6 +86,8 @@ entities:
     - type: GridTree
     - type: Broadphase
     - type: OccluderTree
+    - type: Parallax
+      parallax: Nullscar
   - uid: 2
     components:
     - type: MetaData
