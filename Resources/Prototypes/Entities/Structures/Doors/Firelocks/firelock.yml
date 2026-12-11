@@ -40,6 +40,7 @@
           acts: ["Destruction"]
     - type: Sprite
       sprite: Structures/Doors/Airlocks/Standard/firelock.rsi
+      snapCardinals: true
       layers:
         - state: closed
           map: ["enum.DoorVisualLayers.Base"]
@@ -198,7 +199,8 @@
   components:
     - type: StationAiWhitelist
     - type: Sprite
-      sprite: Structures/Doors/edge_door_hazard.rsi
+      sprite: Structures/Doors/edge_door_hazard.rsi      
+      snapCardinals: false
     - type: Airtight
       airBlocked: false
       noAirWhenFullyAirBlocked: false
