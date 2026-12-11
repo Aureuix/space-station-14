@@ -321,7 +321,6 @@
     enabled: false
   - type: PointLight
     enabled: false
-    offset: "0, -0.5"
   - type: ContainerContainer
     containers:
       light_bulb: !type:ContainerSlot
