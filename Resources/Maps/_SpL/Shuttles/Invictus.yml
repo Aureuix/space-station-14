@@ -41,6 +41,7 @@ entities:
   - uid: 1
     components:
     - type: MetaData
+      name: SpL-CIV-649 Invictus
     - type: Transform
       parent: invalid
     - type: MapGrid
