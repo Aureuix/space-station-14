@@ -4,6 +4,7 @@ using Content.Shared.Hands.EntitySystems;
 using Content.Shared.IdentityManagement;
 using Content.Shared.Interaction;
 using Content.Shared.Popups;
+using Content.Shared.Kitchen.Components;
 using Content.Shared.Storage.Components;
 using Content.Shared.Verbs;
 using Content.Shared.Whitelist;
@@ -23,6 +24,7 @@ public abstract class SharedSmartFridgeSystem : EntitySystem
     [Dependency] private readonly SharedContainerSystem _container = default!;
     [Dependency] private readonly SharedHandsSystem _hands = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;
+    [Dependency] private readonly IEntityManager _entityManager = default!; // Kin Bin
 
     public override void Initialize()
     {
@@ -50,16 +52,22 @@ public abstract class SharedSmartFridgeSystem : EntitySystem
         if (!_container.TryGetContainer(ent, ent.Comp.Container, out var container))
             return false;
 
+        // Kin Bin. This is dumb but the alternative is writing an entire copy of this system for the grinder, and that's even dumber
+        if (_entityManager.TryGetComponent<ReagentGrinderComponent>(ent, out var grinder))
+
         if (!Allowed(ent, user))
             return true;
 
         bool anyInserted = false;
         foreach (var used in usedItems)
         {
+            // Kin Bin
+            if (grinder is not null && container.Count >= grinder.StorageMaxEntities)   
+                break;
+
             if (!_whitelist.CheckBoth(used, ent.Comp.Blacklist, ent.Comp.Whitelist))
                 continue;
             anyInserted = true;
-
             _container.Insert(used, container);
         }
 

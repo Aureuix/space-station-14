@@ -797,6 +797,11 @@
     - type: Tag
       tags:
         - CyberHandItem
+    - type: SmartFridge # Kin Bin: Filling from bags
+      container: "inputContainer"
+      whitelist:
+        components:
+        - Extractable
 
 - type: entity
   name: mini hoe cybernetic arm attachment

@@ -53,10 +53,15 @@
     board: ReagentGrinderMachineCircuitboard
   - type: ContainerContainer
     containers:
-      beakerSlot: !type:ContainerSlot
       inputContainer: !type:Container
+      beakerSlot: !type:ContainerSlot
       machine_board: !type:Container
-      machine_parts: !type:Container
+      machine_parts: !type:Container  
+  - type: SmartFridge # Kin Bin: Filling from bags
+    container: "inputContainer"
+    whitelist:
+      components:
+      - Extractable
 
 - type: entity
   parent: Recycler #too different so different parent
