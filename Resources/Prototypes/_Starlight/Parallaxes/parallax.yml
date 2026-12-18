@@ -4,23 +4,28 @@
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/AstroDust.png"
+      slowness: 0.99
       scale: "1, 1"
       scrolling: "-0.1, 0.1"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/AstroBackground_stars.png"
+      slowness: 0.98
       scale: "0.1, 0.1"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/AstroBackground_stars_2.png"
+      slowness: 0.97
       scale: "0.1, 0.1"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/AstroStars.png"
+      slowness: 0.96
       scale: "0.3, 0.3"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/AstroStars2.png"
+      slowness: 0.96
       scale: "0.3, 0.3"
   layersLQ:
     - texture:
@@ -35,19 +40,23 @@
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/AxiomaBackground_space.png"
+      slowness: 0.99
       scale: "1, 1"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/AxiomaBackground_stars.png"
+      slowness: 0.98
       scale: "1, 1"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/AxiomaDust.png"
+      slowness: 0.97
       scale: "2, 2"
       scrolling: "-0.1, 0.1"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/AxiomaStars.png"
+      slowness: 0.96
       scale: "1, 1"
   layersLQ:
     - texture:
@@ -63,26 +72,32 @@
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/donutspace.png"
+      slowness: 0.99
       scale: "1, 1"
     - texture:
         !type:GeneratedParallaxTextureSource
+        slowness: 0.98
         id: "hq_wizard_stars"
         configPath: "/Prototypes/Parallaxes/parallax_config_stars.toml"
     - texture:
         !type:GeneratedParallaxTextureSource
+        slowness: 0.97
         id: "hq_wizard_stars_dim"
         configPath: "/Prototypes/Parallaxes/parallax_config_stars_dim.toml"
     - texture:
         !type:GeneratedParallaxTextureSource
+        slowness: 0.96
         id: "hq_wizard_stars_faster"
         configPath: "/Prototypes/Parallaxes/parallax_config_stars-2.toml"
     - texture:
         !type:GeneratedParallaxTextureSource
+        slowness: 0.95
         id: "hq_wizard_stars_dim_faster"
         configPath: "/Prototypes/Parallaxes/parallax_config_stars_dim-2.toml"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/Parallaxes/planet.png"
+      slowness: 0.94
       scale: "1, 1"
       tiled: false
   layersLQ:
@@ -99,28 +114,34 @@
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/EclipseBackground_space.png"
+      slowness: 0.99
       scale: "1, 1"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/EclipseStars_Background.png"
+      slowness: 0.98
       scale: "1, 1"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/EclipseDust.png"
+      slowness: 0.97
       scale: "1, 1"
       scrolling: "-0.02, 0.02"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/EclipseNebulae.png"
+      slowness: 0.96
       scale: "1, 1"
       scrolling: "-0.02, 0.02"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/EclipseStars.png"
+      slowness: 0.95
       scale: "1, 1"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/EclipsePlanets.png"
+      slowness: 0.94
       scale: "1, 1"
       tiled: false
   layersLQ:
@@ -137,12 +158,14 @@
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/shoreline_water.png"
+      slowness: 0.02
       scrolling: "0.1, 0"
       tiled: true
       shader: ""
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/shoreline_water.png"
+      slowness: 0.01
       scrolling: "-0.1, 0"
       tiled: true
       shader: ""
@@ -150,6 +173,7 @@
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/shoreline_water.png"
+      slowness: 0.0
       scrolling: "-0.1, 0"
       tiled: true
       shader: ""
@@ -161,19 +185,21 @@
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/shoreline_water.png"
+      slowness: 0.02
       scrolling: "0.1, 0"
       tiled: true
       shader: ""
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/shoreline_water.png"
-
+      slowness: 0.01
       scrolling: "-0.1, 0"
       tiled: true
       shader: ""
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/IceParallax.png"
+      slowness: 0.0
       scrolling: "0, 0"
       tiled: true
       shader: ""
@@ -192,6 +218,7 @@
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/Tiles/Planet/Snow/ice.png"
+      slowness: 0.01
       scrolling: "0, 0"
       tiled: true
       shader: ""
@@ -199,6 +226,7 @@
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/Tiles/Planet/Snow/ice.png"
+      slowness: 0.0
       scrolling: "-0, 0"
       tiled: true
       shader: ""
@@ -231,26 +259,32 @@
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/DeltaParallaxBG.png"
+      slowness: 0.99
       scale: "0.5, 0.5"
     - texture:
         !type:GeneratedParallaxTextureSource
+        slowness: 0.98
         id: "hq_wizard_stars"
         configPath: "/Prototypes/Parallaxes/parallax_config_stars.toml"
     - texture:
         !type:GeneratedParallaxTextureSource
+        slowness: 0.97
         id: "hq_wizard_stars_dim"
         configPath: "/Prototypes/Parallaxes/parallax_config_stars_dim.toml"
     - texture:
         !type:GeneratedParallaxTextureSource
+        slowness: 0.96
         id: "hq_wizard_stars_faster"
         configPath: "/Prototypes/Parallaxes/parallax_config_stars-2.toml"
     - texture:
         !type:GeneratedParallaxTextureSource
+        slowness: 0.95
         id: "hq_wizard_stars_dim_faster"
         configPath: "/Prototypes/Parallaxes/parallax_config_stars_dim-2.toml"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/DeltaParallaxNeb.png"
+      slowness: 0.94
       scale: "1, 1"
       tiled: false
   layersLQ:
@@ -277,11 +311,12 @@
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/arid.png"
+      slowness: 0.98 
       scale: "0.9, 0.9"
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/_Starlight/Parallaxes/arid_haze.png"
-      slowness: 0.9
+      slowness: 0.95
       scale: "4, 4"
       scrolling: "0.1, 0.4"
 
