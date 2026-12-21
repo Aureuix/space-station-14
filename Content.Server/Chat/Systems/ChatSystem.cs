@@ -638,7 +638,7 @@ public sealed partial class ChatSystem : SharedChatSystem
                 speech = proto;
         }
 
-        name = FormattedMessage.EscapeText(name);
+        name = FormattedMessage.RemoveMarkupPermissive(name);
 
         // Starlight - Start
         var wrappedMessage = WrapPublicMessage(source, name, message.Text, language: language); // Starlight
@@ -713,7 +713,7 @@ public sealed partial class ChatSystem : SharedChatSystem
             RaiseLocalEvent(source, nameEv);
             name = nameEv.VoiceName;
         }
-        name = FormattedMessage.EscapeText(name);
+        name = FormattedMessage.RemoveMarkupPermissive(name);
 
         var languageObfuscatedMessage = SanitizeInGameICMessage(source, _language.ObfuscateSpeech(message.Text, language), out var emoteStr, true, _configurationManager.GetCVar(CCVars.ChatPunctuation),
         (!CultureInfo.CurrentCulture.IsNeutralCulture && CultureInfo.CurrentCulture.Parent.Name == "en")
