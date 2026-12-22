@@ -72297,7 +72297,7 @@ entities:
     - type: Transform
       pos: -1.4037026,-21.457129
       parent: 2
-- proto: CompuerShuttleSalvage
+- proto: ComputerShuttleSalvage
   entities:
   - uid: 11254
     components:

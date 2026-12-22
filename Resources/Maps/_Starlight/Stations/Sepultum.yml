@@ -87925,7 +87925,7 @@ entities:
       rot: -1.5707963267948966 rad
       pos: -74.5,56.5
       parent: 2
-- proto: CompuerShuttleSalvage
+- proto: ComputerShuttleSalvage
   entities:
   - uid: 14471
     components:

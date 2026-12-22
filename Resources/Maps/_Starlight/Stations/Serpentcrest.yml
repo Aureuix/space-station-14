@@ -74870,7 +74870,7 @@ entities:
     - type: Transform
       pos: 4.4519825,41.831226
       parent: 2
-- proto: CompuerShuttleSalvage
+- proto: ComputerShuttleSalvage
   entities:
   - uid: 11817
     components:
