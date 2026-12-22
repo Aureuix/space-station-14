@@ -353,7 +353,7 @@ public sealed class TelephoneSystem : SharedTelephoneSystem
         RaiseLocalEvent(messageSource, ev);
 
         var name = ev.VoiceName;
-        name = FormattedMessage.EscapeText(name);
+        name = FormattedMessage.RemoveMarkupPermissive(name);
 
         SpeechVerbPrototype speech;
         if (ev.SpeechVerb != null && _prototype.Resolve(ev.SpeechVerb, out var evntProto))

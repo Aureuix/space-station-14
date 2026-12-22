@@ -151,7 +151,7 @@ public sealed class RadioSystem : EntitySystem
             name = entityName;
         if (name == null)
             name = string.Empty;
-        name = FormattedMessage.EscapeText(name);
+        name = FormattedMessage.RemoveMarkupPermissive(name);
 
         SpeechVerbPrototype speech;
         if (evt.SpeechVerb != null && _prototype.Resolve(evt.SpeechVerb, out var evntProto))
@@ -270,7 +270,7 @@ public sealed class RadioSystem : EntitySystem
             name = entityName;
         if (name == null)
             name = string.Empty;
-        name = FormattedMessage.EscapeText(name);
+        name = FormattedMessage.RemoveMarkupPermissive(name);
 
         SpeechVerbPrototype speech;
         if (evt.SpeechVerb != null && _prototype.Resolve(evt.SpeechVerb, out var evntProto))
