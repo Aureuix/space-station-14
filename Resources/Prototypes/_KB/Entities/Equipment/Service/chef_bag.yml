@@ -1,0 +1,25 @@
+- type: entity
+  name: chef bag
+  id: ChefBag
+  parent: BaseStorageItem
+  description: A bag for chefs to easily manage cooking ingredients.
+  components:
+  - type: Sprite
+    sprite: _KB/Equipment/Service/chef_bag.rsi
+    state: icon
+  - type: Item
+    storedRotation: -90
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - belt
+  - type: Storage
+    grid:
+    - 0,0,5,3
+    maxItemSize: Small
+    quickInsert: true
+    areaInsert: true
+    whitelist:
+      components:
+        - Edible
+  - type: Dumpable
