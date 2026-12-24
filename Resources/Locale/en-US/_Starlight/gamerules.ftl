@@ -18,3 +18,9 @@ all-at-once-except-zombieteors-description = It's almost just not your day...
 
 aller-at-once-except-zombieteors-title = Almost Aller at Once
 aller-at-once-except-zombieteors-description = You have fucked up now.
+
+function-title = Function
+function-description = I heard there's going to be coleslaw!
+
+distress-signal-title = Distress Signal
+distress-signal-description = Respond to an unknown distress signal on a nearby planet's surface.

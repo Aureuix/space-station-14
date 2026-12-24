@@ -268,10 +268,10 @@
   rules:
   - Xenoborgs
   # - DummyNonAntagChance 🌟Starlight🌟
-  - SubGamemodesRuleNoXenoborg # Starlight. no two motherships. Allows wizards to spawn on Xenoborgs. Space is dangerous, yo.
-  - BasicStationEventScheduler
-  - MeteorSwarmScheduler
-  - SpaceTrafficControlEventScheduler
+  # - SubGamemodesRuleNoXenoborg # Starlight. no two motherships. Allows wizards to spawn on Xenoborgs. Space is dangerous, yo. # SpL- removed
+  # - BasicStationEventScheduler # SpL- temporarily disabled so that the xorgs are the focus
+  # - MeteorSwarmScheduler # SpL- temporarily disabled so that the xorgs are the focus
+  # - SpaceTrafficControlEventScheduler # SpL- temporarily disabled so that the xorgs are the focus
   - BasicRoundstartVariation
 
 - type: gamePreset
@@ -373,9 +373,10 @@
   description: eventlight-description
   showInVote: false
   rules:
-    - SpaceTrafficControlEventScheduler
+    # - SpaceTrafficControlEventScheduler # SpL- removed
     - ThiefGamerule
     - BasicRoundstartVariation
+    - MeteorSwarmMildScheduler # SpL- added
 
 - type: gamePreset
   id: ShitStation
@@ -388,9 +389,9 @@
   minPlayers: 60
   rules:
     - DerelictGenericCyborgSpawn
-    - DerelictGenericCyborgSpawn # Starlight. To account for the ultrapop.
+    # - DerelictGenericCyborgSpawn # Starlight. To account for the ultrapop. # SpL- removed
     - BasicStationEventScheduler
-    - BasicStationEventScheduler # Starlight. More events without ramping events. What could go wrong?
+    # - BasicStationEventScheduler # Starlight. More events without ramping events. What could go wrong? # SpL- removed
     - MeteorSwarmMildScheduler
     - SubGamemodesRule
     - IonStorm
@@ -402,3 +403,16 @@
     - BasicRoundstartVariation
     - BasicRoundstartVariation # Starlight. Dirtier.
     - BasicRoundstartVariation # Starlight. This is Janitor Kessler.
+
+# SpL start
+- type: gamePreset
+  id: Function # Solely an admeme prop
+  name: function-title
+  showInVote: false
+  description: function-description
+
+- type: gamePreset
+  id: DistressSignal # Solely an admeme prop
+  name: distress-signal-title
+  showInVote: false
+  description: distress-signal-description
