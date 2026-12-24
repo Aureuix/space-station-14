@@ -1,0 +1,35 @@
+﻿- type: lobbyBackground
+  id: ItCouldntHave It Couldn't Have
+  background: /Textures/_Starlight/LobbyScreens/bombdefusalborg.webp
+  title: lobby-state-background-itcouldnthave-title
+  artist: lobby-state-background-itcouldnthave-artist
+
+- type: lobbyBackground
+  id: KinattheMarrBar
+  background: /Textures/_Starlight/LobbyScreens/turncoats.webp
+  title: lobby-state-background-kinatthemarrbar-title
+  artist: lobby-state-background-kinatthemarrbar-artist
+  
+- type: lobbyBackground
+  id: OomuAraneidae
+  background: /Textures/_Starlight/LobbyScreens/bombdefusalborg.webp
+  title: lobby-state-background-oomuaraneidae-title
+  artist: lobby-state-background-oomuaraneidae-artist
+
+- type: lobbyBackground
+  id: RootBeer
+  background: /Textures/_Starlight/LobbyScreens/turncoats.webp
+  title: lobby-state-background-rootbeer-title
+  artist: lobby-state-background-rootbeer-artist
+  
+- type: lobbyBackground
+  id: KillTheChild
+  background: /Textures/_Starlight/LobbyScreens/bombdefusalborg.webp
+  title: lobby-state-background-killthechild-title
+  artist: lobby-state-background-killthechild-artist
+
+- type: lobbyBackground
+  id: TheDark
+  background: /Textures/_Starlight/LobbyScreens/turncoats.webp
+  title: lobby-state-background-thedark-title
+  artist: lobby-state-background-thedark-artist
