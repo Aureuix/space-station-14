@@ -35793,7 +35793,7 @@ entities:
     - type: Transform
       pos: -8.453419,-34.363056
       parent: 2
-- proto: CompuerShuttleSalvage
+- proto: ComputerShuttleSalvage
   entities:
   - uid: 5544
     components:

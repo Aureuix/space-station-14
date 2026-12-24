@@ -9410,7 +9410,7 @@ entities:
     - type: Transform
       pos: 19.367804,8.684191
       parent: 2
-- proto: CompuerShuttleSalvage
+- proto: ComputerShuttleSalvage
   entities:
   - uid: 1180
     components:

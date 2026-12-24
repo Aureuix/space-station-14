@@ -83454,7 +83454,7 @@ entities:
     - type: Transform
       pos: 36.43559,-39.44592
       parent: 2
-- proto: CompuerShuttleSalvage
+- proto: ComputerShuttleSalvage
   entities:
   - uid: 13014
     components:
