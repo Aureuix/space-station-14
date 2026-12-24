@@ -404,8 +404,8 @@ namespace Content.Server.RoundEnd
             if (mins != 0 && _gameTiming.CurTime - AutoCallStartTime > TimeSpan.FromMinutes(mins))
             {
                 if (!_shuttle.EmergencyShuttleArrived && ExpectedCountdownEnd is null && _shuttleCallsEnabled) //Starlight-edit
-                {
-                    StartCallVote(); // Starlight-edit
+                { 
+                    RequestRoundEnd(null, false, "round-end-system-shuttle-auto-called-announcement"); // SpL
                     _autoCalledBefore = true;
                 }
 
@@ -422,7 +422,7 @@ namespace Content.Server.RoundEnd
             return AutoCallStartTime + TimeSpan.FromMinutes(autoCalledBefore);
         }
         
-        #region Starlight
+        /*#region Starlight
         private void StartCallVote()
         {
             var options = new VoteOptions() { DisplayVotes = false, Duration = TimeSpan.FromSeconds(30), VoterEligibility = VoteManager.VoterEligibility.NonAntag, Title = Loc.GetString("round-end-system-shuttle-auto-called-call-vote")};
@@ -449,7 +449,7 @@ namespace Content.Server.RoundEnd
                 }
             };
         }
-        #endregion
+        #endregion*/
     }
 
     public sealed class RoundEndSystemChangedEvent : EntityEventArgs
