@@ -2,7 +2,7 @@
   id: Spaceport
   sound:
     params:
-      volume: -4
+      volume: -8
     collection: AmbienceSpaceport
   fadeIn: true
   interruptable: true
