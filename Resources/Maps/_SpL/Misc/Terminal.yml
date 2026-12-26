@@ -4,8 +4,8 @@ meta:
   engineVersion: 295.0.4
   forkId: ""
   forkVersion: ""
-  time: 12/25/2026 23:25:28
-  entityCount: 7871
+  time: 12/26/2026 19:22:22
+  entityCount: 7875
 maps: []
 grids:
 - 1
@@ -3545,6 +3545,8 @@ entities:
     - type: Transform
       parent: 1
       pos: -0.5,25.5
+    - type: AccessReader
+      accessListsOriginal: []
   - uid: 116
     components:
     - type: Transform
@@ -13195,6 +13197,26 @@ entities:
     - type: Transform
       parent: 1
       pos: -11.5,26.5
+  - uid: 7872
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,8.5
+  - uid: 7873
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,9.5
+  - uid: 7874
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,12.5
+  - uid: 7875
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,11.5
 - proto: CableHV
   entities:
   - uid: 1859
@@ -23102,49 +23124,37 @@ entities:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
-      pos: 0.5,31.5
-    - type: PowerConsumer
-      drawRate: 600
-  - uid: 3509
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
       pos: 0.5,37.5
-    - type: PowerConsumer
-      drawRate: 600
-  - uid: 3510
+  - uid: 3509
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: -1.5,37.5
-    - type: PowerConsumer
-      drawRate: 600
-  - uid: 3511
+  - uid: 3510
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: -1.5,31.5
-    - type: PowerConsumer
-      drawRate: 600
+  - uid: 3511
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 0.5,31.5
   - uid: 3512
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
-      pos: 22.5,37.5
-    - type: PowerConsumer
-      drawRate: 600
+      pos: 22.5,43.5
   - uid: 3513
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
-      pos: 22.5,43.5
-    - type: PowerConsumer
-      drawRate: 600
+      pos: 22.5,37.5
 - proto: FaxMachineSyndie
   entities:
   - uid: 3514
@@ -33411,6 +33421,8 @@ entities:
     - type: Transform
       parent: 1
       pos: 11.5,24.5
+    - type: AccessReader
+      accessListsOriginal: []
   - uid: 4827
     components:
     - type: Transform
@@ -34539,6 +34551,8 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 12.5,26.5
+    - type: AccessReader
+      accessListsOriginal: []
     - type: DoorBolt
       boltsDown: True
 - proto: PlayerStationAiEmpty
