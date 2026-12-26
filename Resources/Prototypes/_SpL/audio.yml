@@ -1,0 +1,21 @@
+﻿- type: ambientMusic
+  id: Spaceport
+  sound:
+    params:
+      volume: -4
+    collection: AmbienceSpaceport
+  fadeIn: true
+  interruptable: true
+  rules: InSpaceport
+  priority: 10
+
+- type: soundCollection
+  id: AmbienceSpaceport
+  files:
+    - /Audio/_SpL/placeholder.ogg
+
+- type: rules
+  id: InSpaceport
+  rules:
+    - !type:OnMapTagRule
+      mapTag: Terminal
