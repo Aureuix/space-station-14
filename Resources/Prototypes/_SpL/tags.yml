@@ -42,6 +42,9 @@
 - type: Tag
   id: IDCardCap
   
+- type: Tag
+  id: Terminal
+  
 # bounty tags
 - type: Tag
   id: SpaceHeaterBoard
