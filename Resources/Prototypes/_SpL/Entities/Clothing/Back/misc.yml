@@ -1,0 +1,121 @@
+﻿- type: entity
+  abstract: true
+  parent: ClothingBackpack
+  id: BaseClothingBackpackRadio
+  name: radio telephone pack
+  description: A heavy-duty pack, used for telecommunications between personnel.
+  components:
+    - type: UserInterface
+      interfaces:
+        enum.HolopadUiKey.InteractionWindow:
+          type: HolopadBoundUserInterface
+        enum.StorageUiKey.Key:
+          type: StorageBoundUserInterface
+    - type: Telephone
+      transmissionRange: Unlimited
+      compatibleRanges:
+        - Grid
+        - Map
+      ringTone: /Audio/_Starlight/Machines/telephone_ring.ogg
+      listeningRange: 0
+    - type: Holopad
+    - type: ActivatableUI
+      key: enum.HolopadUiKey.InteractionWindow
+    - type: TypingIndicator
+      proto: robot
+    - type: Speech
+      speechVerb: Robotic
+      speechSounds: PhoneSpeak
+    - type: EntityTableContainerFill
+      containers:
+        storagebase:
+          id: HandLabeler
+    - type: Tag
+      tags:
+        - BlacklistChameleon
+
+- type: entity
+  parent: [BaseSecurityCommandContraband, BaseClothingBackpackRadio]
+  id: ClothingBackpackRadio
+  components:
+    - type: Sprite
+      sprite: _SpL/Clothing/Back/rtp.rsi
+    - type: Appearance
+    - type: GenericVisualizer
+      visuals:
+        enum.TelephoneVisuals.Key:
+          lights:
+            Idle: { state: icon }
+            Calling: { state: ring }
+            Ringing: { state: ring }
+            InCall: { state: ear }
+            EndingCall: { state: ring }
+
+- type: entity
+  parent: [BaseNanoTrasenContraband, BaseClothingBackpackRadio]
+  id: ClothingBackpackRadioNT
+  name: NT radio telephone pack
+  components:
+    - type: Sprite
+      sprite: _Starlight/Clothing/Back/rtp.rsi
+    - type: Appearance
+    - type: GenericVisualizer
+      visuals:
+        enum.TelephoneVisuals.Key:
+          lights:
+            Idle: { state: icon }
+            Calling: { state: ring }
+            Ringing: { state: ring }
+            InCall: { state: ear }
+            EndingCall: { state: ring }
+    - type: Telephone
+      transmissionRange: Unlimited
+      compatibleRanges:
+        - Grid
+        - Map
+        - Unlimited
+      ringTone: /Audio/_Starlight/Machines/telephone_ring.ogg
+      listeningRange: 0
+    - type: Holopad
+    - type: ActivatableUI
+      key: enum.HolopadUiKey.InteractionWindow
+    - type: ExplosionResistance
+      damageCoefficient: 0.1
+    - type: Storage
+      maxItemSize: Huge
+      grid:
+        - 0,0,8,3
+
+- type: entity
+  parent: [BaseCentcommContraband, BaseClothingBackpackRadio]
+  id: ClothingBackpackRadioCC
+  name: CC radio telephone pack
+  components:
+    - type: Sprite
+      sprite: _SpL/Clothing/Back/rtp-green.rsi
+    - type: Appearance
+    - type: GenericVisualizer
+      visuals:
+        enum.TelephoneVisuals.Key:
+          lights:
+            Idle: { state: icon }
+            Calling: { state: ring }
+            Ringing: { state: ring }
+            InCall: { state: ear }
+            EndingCall: { state: ring }
+    - type: Telephone
+      transmissionRange: Unlimited
+      compatibleRanges:
+        - Grid
+        - Map
+        - Unlimited
+      ringTone: /Audio/_Starlight/Machines/telephone_ring.ogg
+      listeningRange: 0
+    - type: Holopad
+    - type: ActivatableUI
+      key: enum.HolopadUiKey.InteractionWindow
+    - type: ExplosionResistance
+      damageCoefficient: 0.1
+    - type: Storage
+      grid:
+        - 0,0,8,3
