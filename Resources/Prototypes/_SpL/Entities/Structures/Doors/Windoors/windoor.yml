@@ -1,0 +1,8 @@
+﻿- type: entity
+  parent: WindoorSecurePlasma
+  id: PlasmaWindoorSecureNTLocked
+  suffix: NT, Locked, Plasma
+  components:
+    - type: ContainerFill
+      containers:
+        board: [ DoorElectronicsNT ]

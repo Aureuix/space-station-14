@@ -1314,6 +1314,15 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsArmory ]
+      
+- type: entity # SpL start
+  parent: HighSecDoor
+  id: HighSecNTLocked 
+  suffix: NT, Locked
+  components:
+    - type: ContainerFill
+      containers:
+        board: [ DoorElectronicsNT ] # SpL end
 
 #Airtight hatch
 
@@ -1334,3 +1343,12 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsMaintenance ]
+      
+- type: entity # SpL start
+  parent: AirlockHatch
+  id: AirlockHatchNanoTrasenLocked
+  suffix: NT, Locked
+  components:
+    - type: ContainerFill
+      containers:
+        board: [ DoorElectronicsMaintenance ] # SpL end

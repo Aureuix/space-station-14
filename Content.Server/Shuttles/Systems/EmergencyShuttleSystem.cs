@@ -72,6 +72,7 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
     [Dependency] private readonly StationSystem _station = default!;
     [Dependency] private readonly TransformSystem _transformSystem = default!;
     [Dependency] private readonly UserInterfaceSystem _uiSystem = default!;
+	[Dependency] private readonly TagSystem _tagSystem = default!; // SpL
 
     private const float ShuttleSpawnBuffer = 1f;
 
@@ -84,6 +85,8 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
     //starlight
     private static readonly ProtoId<TagPrototype> DockEscapeTag = "DockEscape";
     //starlight end
+
+	private static readonly ProtoId<TagPrototype> CentCommTag = "CentComm"; // SpL change
 
     public override void Initialize()
     {
@@ -640,6 +643,7 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
         _metaData.SetEntityName(map, Loc.GetString("map-name-centcomm"));
         component.Entity = grid;
         _shuttle.TryAddFTLDestination(mapId, true, out _);
+		_tagSystem.AddTag(map, CentCommTag); // SpL
         Log.Info($"Created centcomm grid {ToPrettyString(grid)} on map {ToPrettyString(map)} for station {ToPrettyString(station)}");
     }
 

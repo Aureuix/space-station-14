@@ -117,6 +117,76 @@
           reagents:
             - ReagentId: Adraferromycadone
               Quantity: 30
+              
+# Vials
+- type: entity
+  parent: ChemistryEmptyVial
+  id: EthanolChemistryVial
+  suffix: ethanol
+  components:
+    - type: Label
+      currentLabel: reagent-name-ethanol
+    - type: SolutionContainerManager
+      solutions:
+        drink:
+          maxVol: 30
+          reagents:
+            - ReagentId: Ethanol
+              Quantity: 30
+    - type: Tag
+      tags: &TagVial
+        - CentrifugeCompatible
+
+- type: entity
+  parent: ChemistryEmptyVial
+  id: NitrogenChemistryVial
+  suffix: nitrogen
+  components:
+    - type: Label
+      currentLabel: reagent-name-nitrogen
+    - type: SolutionContainerManager
+      solutions:
+        drink:
+          maxVol: 30
+          reagents:
+            - ReagentId: Nitrogen
+              Quantity: 30
+    - type: Tag
+      tags: *TagVial
+      
+- type: entity
+  parent: ChemistryEmptyVial
+  id: SodiumChemistryVial
+  suffix: sodium
+  components:
+    - type: Label
+      currentLabel: reagent-name-sodium
+    - type: SolutionContainerManager
+      solutions:
+        drink:
+          maxVol: 30
+          reagents:
+            - ReagentId: Sodium
+              Quantity: 30
+    - type: Tag
+      tags: *TagVial
+      
+- type: entity
+  parent: ChemistryEmptyVial
+  id: PotassiumChemistryVial
+  suffix: potassium
+  components:
+    - type: Label
+      currentLabel: reagent-name-potassium
+    - type: SolutionContainerManager
+      solutions:
+        drink:
+          maxVol: 30
+          reagents:
+            - ReagentId: Potassium
+              Quantity: 30
+    - type: Tag
+      tags: *TagVial
 
 # Adminspawn jugs
 

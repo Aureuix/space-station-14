@@ -333,15 +333,15 @@
   conditions:
   - !type:BuyerAccessCondition
 
-- type: listing
-  id: VendorSalvageBoxFlare
-  productEntity: BoxFlare
-  cost:
-    SalvageTicket: 15
-  categories:
-  - SalvageConsumeables
-  conditions:
-  - !type:BuyerAccessCondition
+#- type: listing # SpL
+#  id: VendorSalvageBoxFlare
+#  productEntity: BoxFlare
+#  cost:
+#    SalvageTicket: 15
+#  categories:
+#  - SalvageConsumeables
+#  conditions:
+#  - !type:BuyerAccessCondition
 
 #Merc Stuff
 - type: listing

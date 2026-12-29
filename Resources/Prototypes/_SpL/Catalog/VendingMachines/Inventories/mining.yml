@@ -19,6 +19,16 @@
     - MiningEquipment
   conditions:
     - !type:BuyerAccessCondition
+      
+- type: listing
+  id: VendorMiningFlarePack
+  productEntity: FlarePack
+  cost:
+    SalvageTicket: 25
+  categories:
+    - MiningEquipment
+  conditions:
+    - !type:BuyerAccessCondition
 
 - type: listing
   id: VendorMiningWeaponHoloflarePistol

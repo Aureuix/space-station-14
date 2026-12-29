@@ -66,12 +66,12 @@ namespace Content.Server.RoundEnd
 
         public TimeSpan AutoCallStartTime;
         private bool _autoCalledBefore = false;
-        // Starlight Start
+        /// Starlight Start 
         public TimeSpan? CallCooldownRemaining => _cooldownTokenSource != null
             ? DefaultCooldownDuration - (_gameTiming.CurTime - (_countdownTokenSource?.Token.CanBeCanceled ?? false ? LastCountdownStart : _gameTiming.CurTime))
             : null;
         private bool _shuttleCallsEnabled = true;
-        // Starlight End
+        // Starlight End 
 
         public override void Initialize()
         {
@@ -82,7 +82,7 @@ namespace Content.Server.RoundEnd
 
         private void SetAutoCallTime()
         {
-            AutoCallStartTime = _gameTiming.CurTime;
+            AutoCallStartTime = TimeSpan.FromMinutes(170); // SpL
         }
 
         private void Reset()

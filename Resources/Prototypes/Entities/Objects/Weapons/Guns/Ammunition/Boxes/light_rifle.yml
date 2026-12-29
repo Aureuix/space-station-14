@@ -30,6 +30,7 @@
   parent: BaseMagazineBoxLightRifle
   id: MagazineBoxLightRifleBig
   name: 7.62x51mm ammunition box (SP) # Spectralight: .30 -> 7.62x51mm
+  description: A robust metal box containing 200 high-power rifle rounds. For the romantic gunman.
   components:
   - type: BallisticAmmoProvider
     capacity: 200

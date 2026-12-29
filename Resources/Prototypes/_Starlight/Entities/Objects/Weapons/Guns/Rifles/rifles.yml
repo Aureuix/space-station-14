@@ -37,7 +37,7 @@
     - state: mag-0
       map: ["enum.GunVisualLayers.Mag"]
   - type: Item
-    size: Huge
+    size: Large
   - type: Clothing
     sprite: _Starlight/Objects/Weapons/Guns/Rifles/lr30.rsi
     quickEquip: false

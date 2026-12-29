@@ -253,12 +253,12 @@
   conditions:
   - !type:BuyerAccessCondition
 
-- type: listing
-  id: VendorMiningBoxFlare
-  productEntity: BoxFlare
-  cost:
-    SalvageTicket: 15
-  categories:
-  - MiningConsumeables
-  conditions:
-  - !type:BuyerAccessCondition
+#- type: listing # SpL
+#  id: VendorMiningBoxFlare
+#  productEntity: BoxFlare
+#  cost:
+#    SalvageTicket: 15
+#  categories:
+#  - MiningConsumeables
+#  conditions:
+#  - !type:BuyerAccessCondition

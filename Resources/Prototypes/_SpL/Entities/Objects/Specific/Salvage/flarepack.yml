@@ -1,0 +1,82 @@
+﻿- type: entity
+  name: flare pack
+  id: FlarePack
+  parent: BaseItem
+  description: A compact pack designed to hold 8 flares for quick use. Only fits in pockets.
+  components:
+    - type: Item
+      size: Small
+      shape:
+        - 0, 0, 1, 1
+      sprite: _SpL/Objects/Specific/Salvage/flarepack.rsi
+    - type: Sprite
+      sprite: _SpL/Objects/Specific/Salvage/flarepack.rsi
+      state: icon
+    - type: ItemSlots
+      slots:
+        flare_slot1:
+          name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
+          whitelist:
+            tags:
+              - Flare
+          priority: 1
+        flare_slot2:
+          name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
+          whitelist:
+            tags:
+              - Flare
+          priority: 1
+        flare_slot3:
+          name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
+          whitelist:
+            tags:
+              - Flare
+          priority: 1
+        flare_slot4:
+          name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
+          whitelist:
+            tags:
+              - Flare
+          priority: 1
+        flare_slot5:
+          name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
+          whitelist:
+            tags:
+              - Flare
+          priority: 1
+        flare_slot6:
+          name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
+          whitelist:
+            tags:
+              - Flare
+          priority: 1
+        flare_slot7:
+          name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
+          whitelist:
+            tags:
+              - Flare
+          priority: 1
+        flare_slot8:
+          name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
+          whitelist:
+            tags:
+              - Flare
+          priority: 1
+    - type: ContainerContainer
+      containers:
+        flare_slot1: !type:ContainerSlot { }
+        flare_slot2: !type:ContainerSlot { }
+        flare_slot3: !type:ContainerSlot { }
+        flare_slot4: !type:ContainerSlot { }
+        flare_slot5: !type:ContainerSlot { }
+        flare_slot6: !type:ContainerSlot { }
+        flare_slot7: !type:ContainerSlot { }
+        flare_slot8: !type:ContainerSlot { }
