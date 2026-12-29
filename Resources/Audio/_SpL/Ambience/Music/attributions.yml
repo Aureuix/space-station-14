@@ -1,9 +1,14 @@
-﻿- files: ["celestial_equinox.ogg"]
+﻿- files: ["afterhours.ogg"]
+  license: "CC-BY-3.0"
+  copyright: "Created by nykaestra for SpectraLight"
+  source: "https://github.com/Aureuix/space-station-14"
+
+- files: ["celestial_equinox.ogg"]
   license: "CC-BY-3.0"
   copyright: "Created by nykaestra for SpectraLight"
   source: "https://github.com/Aureuix/space-station-14"
   
-- files: ["placeholder.ogg"]
+- files: ["spaceport.ogg"]
   license: "CC-BY-3.0"
   copyright: "Created by nykaestra for SpectraLight"
   source: "https://github.com/Aureuix/space-station-14"

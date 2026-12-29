@@ -6,9 +6,12 @@
   components:
     - type: Item
       size: Small
+      shape:
+        - 0, 0, 1, 1
       sprite: _SpL/Objects/Specific/Salvage/flarepack.rsi
     - type: Sprite
       sprite: _SpL/Objects/Specific/Salvage/flarepack.rsi
+      state: icon
     - type: ItemSlots
       slots:
         flare_slot1:

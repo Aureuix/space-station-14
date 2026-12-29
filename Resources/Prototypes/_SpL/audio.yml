@@ -12,10 +12,32 @@
 - type: soundCollection
   id: AmbienceSpaceport
   files:
-    - /Audio/_SpL/placeholder.ogg
+    - /Audio/_SpL/Ambience/Music/spaceport.ogg
 
 - type: rules
   id: InSpaceport
   rules:
     - !type:OnMapTagRule
       mapTag: Terminal
+      
+- type: ambientMusic
+  id: CentComm
+  sound:
+    params:
+      volume: -18
+    collection: AmbienceCentComm
+  fadeIn: true
+  interruptable: true
+  rules: InCentComm
+  priority: 10
+
+- type: soundCollection
+  id: AmbienceCentComm
+  files:
+    - /Audio/_SpL/Ambience/Music/afterhours.ogg
+
+- type: rules
+  id: InCentComm
+  rules:
+    - !type:OnMapTagRule
+      mapTag: CentComm
