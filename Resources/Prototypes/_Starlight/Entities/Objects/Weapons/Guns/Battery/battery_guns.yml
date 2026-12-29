@@ -56,7 +56,7 @@
 
 - type: entity
   name: MiS-09 energy gun # SpL
-  parent: [ BaseWeaponBatterySmall, BaseSecurityContraband ]
+  parent: [ BaseWeaponBattery, BaseSecurityContraband ]
   id: WeaponEnergyGun
   description: An energy gun capable of switching between lethal and debilitating lasers, the MiS-09 is an outdated Microstar model licensed to NanoTrasen as part of a general supply contract. # SpL
   components:
@@ -69,15 +69,18 @@
       map: ["enum.FireModesLayers.FireMode"]
     - state: disable-unshaded-0
       map: ["enum.GunVisualLayers.MagUnshaded"]
-      shader: unshaded
-  - type: Item
-    heldPrefix: disable4
+      shader: unshaded    
   - type: MagazineVisuals
     magState: disable
     steps: 5
     zeroVisible: true
   - type: Gun
     fireRate: 2 # SpL- prevents bad inheritance
+  - type: Item
+    size: Large
+    shape:
+      - 0,0,2,1
+    heldPrefix: disable4
   - type: BatteryAmmoProvider
     proto: DisablerBolt
     fireCost: 50

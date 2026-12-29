@@ -127,7 +127,7 @@
     - CentrifugeCompatible
 
 - type: entity
-  parent: ChemistryEmptyVialSmall
+  parent: ChemistryEmptyVial # SpL
   id: RadiumChemistryVial
   suffix: radium
   components:
@@ -136,15 +136,15 @@
   - type: SolutionContainerManager
     solutions:
       drink:
-        maxVol: 10
+        maxVol: 30 # SpL
         reagents:
           - ReagentId: Radium
-            Quantity: 5
+            Quantity: 30 # SpL
   - type: Tag
     tags: *TagVial
 
 - type: entity
-  parent: ChemistryEmptyVialSmall
+  parent: ChemistryEmptyVial # SpL
   id: ChlorineChemistryVial
   suffix: chlorine
   components:
@@ -153,10 +153,10 @@
   - type: SolutionContainerManager
     solutions:
       drink:
-        maxVol: 10
+        maxVol: 30 # SpL
         reagents:
           - ReagentId: Chlorine
-            Quantity: 5
+            Quantity: 30 # SpL
   - type: Tag
     tags: *TagVial
 

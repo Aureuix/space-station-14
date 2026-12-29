@@ -1,0 +1,190 @@
+﻿- type: entity
+  parent: [WeaponRifleLecter, BaseSecurityContraband]
+  id: WeaponRifleLecterEmpty
+  suffix: Empty
+  components:
+    - type: ItemSlots
+      slots:
+        gun_magazine:
+          name: Magazine
+          startingItem: 
+          insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+          ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
+          priority: 2
+          whitelist:
+            tags:
+              - MagazineRifle
+        gun_chamber:
+          name: Chamber
+          startingItem: 
+          priority: 1
+          whitelist:
+            tags:
+              - CartridgeRifle
+
+- type: entity
+  parent: [WeaponRifleLeikha, BaseSecurityContraband]
+  id: WeaponRifleLeikhaEmpty
+  suffix: Empty
+  components:
+    - type: ItemSlots
+      slots:
+        gun_magazine:
+          name: Magazine
+          startingItem:
+          insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+          ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
+          priority: 2
+          whitelist:
+            tags:
+              - MagazineRifle
+        gun_chamber:
+          name: Chamber
+          startingItem:
+          priority: 1
+          whitelist:
+            tags:
+              - CartridgeRifle
+
+- type: entity
+  parent: [WeaponPistolMk58, BaseSecuritySalvageContraband]
+  id: WeaponPistolMk58Empty
+  suffix: Empty
+  components:
+    - type: ItemSlots
+      slots:
+        gun_magazine:
+          name: Magazine
+          startingItem: 
+          insertSound: /Audio/Weapons/Guns/MagIn/pistol_magin.ogg
+          ejectSound: /Audio/Weapons/Guns/MagOut/pistol_magout.ogg
+          priority: 2
+          whitelist:
+            tags:
+              - MagazinePistol
+        gun_chamber:
+          name: Chamber
+          startingItem: 
+          priority: 1
+          whitelist:
+            tags:
+              - CartridgePistol
+
+- type: entity
+  parent: [WeaponPistolEnforcer, BaseSecurityContraband]
+  id: WeaponPistolEnforcerEmpty
+  suffix: Empty
+  components:
+    - type: ItemSlots
+      slots:
+        gun_magazine:
+          name: Magazine
+          startingItem:
+          insertSound: /Audio/Weapons/Guns/MagIn/pistol_magin.ogg
+          ejectSound: /Audio/Weapons/Guns/MagOut/pistol_magout.ogg
+          priority: 2
+          whitelist:
+            tags:
+              - MagazinePistol
+        gun_chamber:
+          name: Chamber
+          startingItem:
+          priority: 1
+          whitelist:
+            tags:
+              - CartridgePistol
+
+- type: entity
+  parent: [WeaponSubMachineGunDrozd, BaseSecurityContraband]
+  id: WeaponSubMachineGunDrozdEmpty
+  suffix: Empty
+  components:
+    - type: ItemSlots
+      slots:
+        gun_magazine:
+          name: Magazine
+          startingItem: 
+          insertSound: /Audio/Weapons/Guns/MagIn/smg_magin.ogg
+          ejectSound: /Audio/Weapons/Guns/MagOut/smg_magout.ogg
+          priority: 2
+          whitelist:
+            tags:
+              - MagazinePistolSubMachineGunSP
+        gun_chamber:
+          name: Chamber
+          startingItem: 
+          priority: 1
+          whitelist:
+            tags:
+              - CartridgePistol
+
+- type: entity
+  parent: [WeaponSubMachineGunSP91RC, BaseSecurityContraband]
+  id: WeaponSubMachineGunSP91RCEmpty
+  suffix: Empty
+  components:
+    - type: ItemSlots
+      slots:
+        gun_magazine:
+          name: Magazine
+          startingItem:
+          insertSound: /Audio/Weapons/Guns/MagIn/smg_magin.ogg
+          ejectSound: /Audio/Weapons/Guns/MagOut/smg_magout.ogg
+          priority: 2
+          whitelist:
+            tags:
+              - MagazinePistolSubMachineGunSP
+        gun_chamber:
+          name: Chamber
+          startingItem:
+          priority: 1
+          whitelist:
+            tags:
+              - CartridgePistol
+
+- type: entity
+  parent: [WeaponSubMachineGunWt550, BaseSecurityContraband]
+  id: WeaponSubMachineGunWt550Empty
+  suffix: Empty
+  components:
+    - type: ItemSlots
+      slots:
+        gun_magazine:
+          name: Magazine
+          startingItem:
+          insertSound: /Audio/Weapons/Guns/MagIn/smg_magin.ogg
+          ejectSound: /Audio/Weapons/Guns/MagOut/smg_magout.ogg
+          priority: 2
+          whitelist:
+            tags:
+              - MagazinePistolSubMachineGunTopMounted
+        gun_chamber:
+          name: Chamber
+          startingItem:
+          priority: 1
+          whitelist:
+            tags:
+              - CartridgePistol
+
+- type: entity
+  parent: [WeaponLightMachineGunM492, BaseSecurityContraband]
+  id: WeaponLightMachineGunM492Empty
+  suffix: Empty, ADMEME
+  components:
+    - type: Item
+      size: Large
+    - type: ItemSlots
+      slots:
+        gun_chamber:
+          name: Chamber
+          startingItem: 
+          priority: 1
+          whitelist:
+            tags:
+              - CartridgeLightRifle
+        gun_magazine:
+          name: Magazine
+          startingItem: 
+          whitelist:
+            tags:
+              - LightRifleHeavy

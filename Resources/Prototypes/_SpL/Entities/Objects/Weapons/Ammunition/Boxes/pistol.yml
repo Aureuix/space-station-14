@@ -1,0 +1,21 @@
+﻿- type: entity
+  parent: BaseMagazineBoxPistol
+  id: MagazineBoxPistolBig
+  name: 9mm ammunition box (SP) # Spectralight: .20 -> 5.56x45mm
+  description: A robust metal box containing 200 small-arms cartridges. For the romantic gunman. # SpL
+  components:
+    - type: BallisticAmmoProvider
+      capacity: 200
+      proto: CartridgePistolSP
+    - type: Sprite
+      sprite: Objects/Weapons/Guns/Ammunition/Boxes/light_rifle.rsi
+      layers:
+        - state: base-b
+          map: ["enum.GunVisualLayers.Base"]
+        - state: magb-1
+          map: ["enum.GunVisualLayers.Mag"]
+    - type: MagazineVisuals
+      magState: magb
+      steps: 4
+      zeroVisible: false
+    - type: Appearance

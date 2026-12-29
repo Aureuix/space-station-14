@@ -76,3 +76,68 @@
       radius: 2.5 #SL
       energy: 1.5 #SL
       color: "#00FF00"
+      castShadows: false
+      
+- type: entity
+  parent: ComputerComms
+  id: NanoTrasenComputerCommsShuttle
+  name: NT communications computer
+  description: A communications computer for NT personnel who don't come from a filthy contractor station. This variant comes with a flight crew ding despite being audible across all of nearby space.
+  components:
+    - type: Sprite
+      layers:
+        - map: ["computerLayerBody"]
+          state: computer
+        - map: ["computerLayerKeyboard"]
+          state: generic_keyboard
+        - map: ["computerLayerScreen"]
+          state: eris_control
+        - map: ["computerLayerKeys"]
+          state: teleport_key
+        - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
+          state: generic_panel_open
+    - type: AccessReader
+      access: [["NTPersonnel"]]
+    - type: CommunicationsConsole
+      title: comms-console-announcement-title-nt
+      color: "#2a64e0"
+      canShuttle: false
+      global: true
+      sound: /Audio/_SpL/Announcements/nt_announce2.ogg
+    - type: PointLight
+      radius: 2.5
+      energy: 1.8
+      color: "#e0da69"
+      castShadows: false
+      
+- type: entity
+  parent: ComputerComms
+  id: NanoTrasenComputerComms
+  name: NT communications computer
+  description: A communications computer for NT personnel who don't come from a filthy contractor station.
+  components:
+    - type: Sprite
+      layers:
+        - map: ["computerLayerBody"]
+          state: computer
+        - map: ["computerLayerKeyboard"]
+          state: generic_keyboard
+        - map: ["computerLayerScreen"]
+          state: eris_control
+        - map: ["computerLayerKeys"]
+          state: teleport_key
+        - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
+          state: generic_panel_open
+    - type: AccessReader
+      access: [["NTPersonnel"]]
+    - type: CommunicationsConsole
+      title: comms-console-announcement-title-nt
+      color: "#2a64e0"
+      canShuttle: false
+      global: true
+      sound: /Audio/_SpL/Announcements/nt_announce2.ogg
+    - type: PointLight
+      radius: 2.5
+      energy: 1.8
+      color: "#e0da69"
+      castShadows: false

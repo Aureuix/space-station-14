@@ -43,3 +43,21 @@
           children:
             - id: PillAmbuzolPlus
               amount: 10
+              
+- type: entity
+  id: VialCaseFilled
+  parent: VialCase
+  name: vial case
+  suffix: Filled
+  description: A convenient, compact box with 6 vials of rare chemicals.
+  components:
+    - type: EntityTableContainerFill
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: ChlorineChemistryVial
+            - id: EthanolChemistryVial
+            - id: NitrogenChemistryVial
+            - id: PotassiumChemistryVial
+            - id: SodiumChemistryVial
+            - id: RadiumChemistryVial
