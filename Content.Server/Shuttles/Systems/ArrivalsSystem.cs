@@ -39,6 +39,7 @@ using Robust.Shared.Timing;
 using Robust.Shared.Utility;
 using Content.Server._Starlight.Station; // Starlight
 using Content.Shared.Station.Components; // Starlight
+using Content.Shared.Tag; // SpL
 
 namespace Content.Server.Shuttles.Systems;
 
@@ -65,10 +66,12 @@ public sealed class ArrivalsSystem : EntitySystem
     [Dependency] private readonly StationSpawningSystem _stationSpawning = default!;
     [Dependency] private readonly StationSystem _station = default!;
     [Dependency] private readonly AntagSelectionSystem _antag = default!;
+    [Dependency] private readonly TagSystem _tagSystem = default!; // SpL
 
     private EntityQuery<PendingClockInComponent> _pendingQuery;
     private EntityQuery<ArrivalsBlacklistComponent> _blacklistQuery;
     private EntityQuery<MobStateComponent> _mobQuery;
+    private static readonly ProtoId<TagPrototype> TerminalTag = "Terminal"; // SpL change
 
     /// <summary>
     /// If enabled then spawns players on an alternate map so they can take a shuttle to the station.
@@ -565,6 +568,7 @@ public sealed class ArrivalsSystem : EntitySystem
         EnsureComp<ArrivalsSourceComponent>(grid.Value);
         EnsureComp<ProtectedGridComponent>(grid.Value);
         EnsureComp<PreventPilotComponent>(grid.Value);
+        _tagSystem.AddTag(mapUid, TerminalTag); // SpL
 
         // Setup planet arrivals if relevant
         if (_cfgManager.GetCVar(CCVars.ArrivalsPlanet))

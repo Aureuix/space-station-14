@@ -44163,7 +44163,7 @@ entities:
     - type: Transform
       pos: 6.565649,-51.402817
       parent: 2
-- proto: CompuerShuttleSalvage
+- proto: ComputerShuttleSalvage
   entities:
   - uid: 3217
     components:

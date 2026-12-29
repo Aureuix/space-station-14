@@ -45652,7 +45652,7 @@ entities:
     - type: Transform
       pos: 41.5,-15.5
       parent: 2
-- proto: CompuerShuttleSalvage
+- proto: ComputerShuttleSalvage
   entities:
   - uid: 15792
     components:

@@ -31093,7 +31093,7 @@ entities:
     - type: Transform
       pos: 25.425264,0.6170881
       parent: 2
-- proto: CompuerShuttleSalvage
+- proto: ComputerShuttleSalvage
   entities:
   - uid: 4901
     components:

@@ -56010,7 +56010,7 @@ entities:
     - type: Transform
       pos: 38.536213,-0.47239208
       parent: 2
-- proto: CompuerShuttleSalvage
+- proto: ComputerShuttleSalvage
   entities:
   - uid: 8058
     components:
