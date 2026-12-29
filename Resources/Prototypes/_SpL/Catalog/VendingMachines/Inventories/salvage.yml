@@ -14,7 +14,7 @@
   id: VendorSalvageFlarePack
   productEntity: FlarePack
   cost:
-    SalvageTicket: 100
+    SalvageTicket: 25
   categories:
     - SalvageEquipment
   conditions:

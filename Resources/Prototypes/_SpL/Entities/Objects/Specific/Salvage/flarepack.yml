@@ -2,13 +2,11 @@
   name: flare pack
   id: FlarePack
   parent: BaseItem
-  description: A compact pack designed to hold 8 flares for quick use.
+  description: A compact pack designed to hold 8 flares for quick use. Only fits in pockets.
   components:
     - type: Item
       size: Small
       sprite: _SpL/Objects/Specific/Salvage/flarepack.rsi
-      shape:
-        - 0, 0, 1, 1
     - type: Sprite
       sprite: _SpL/Objects/Specific/Salvage/flarepack.rsi
     - type: ItemSlots

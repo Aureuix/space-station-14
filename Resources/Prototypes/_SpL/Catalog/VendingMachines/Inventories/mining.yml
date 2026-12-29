@@ -24,7 +24,7 @@
   id: VendorMiningFlarePack
   productEntity: FlarePack
   cost:
-    SalvageTicket: 100
+    SalvageTicket: 25
   categories:
     - MiningEquipment
   conditions:
