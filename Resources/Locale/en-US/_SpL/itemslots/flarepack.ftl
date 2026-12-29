@@ -1,0 +1,1 @@
+﻿flare-pack-slot-component-slot-name-flare = Flare

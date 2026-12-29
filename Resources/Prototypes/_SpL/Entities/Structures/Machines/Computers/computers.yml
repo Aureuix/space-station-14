@@ -99,7 +99,7 @@
     - type: AccessReader
       access: [["NTPersonnel"]]
     - type: CommunicationsConsole
-      title: comms-console-announcement-title-nt
+      title: comms-console-announcement-title-nt-flight
       color: "#2a64e0"
       canShuttle: false
       global: true
@@ -135,7 +135,7 @@
       color: "#2a64e0"
       canShuttle: false
       global: true
-      sound: /Audio/_SpL/Announcements/nt_announce2.ogg
+      sound: /Audio/_SpL/Announcements/nt_announce.ogg
     - type: PointLight
       radius: 2.5
       energy: 1.8
