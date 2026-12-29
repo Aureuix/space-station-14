@@ -9,6 +9,16 @@
     - !type:ListingLimitedStockCondition
       stock: 1
     - !type:BuyerAccessCondition
+      
+- type: listing
+  id: VendorSalvageFlarePack
+  productEntity: FlarePack
+  cost:
+    SalvageTicket: 100
+  categories:
+    - SalvageEquipment
+  conditions:
+    - !type:BuyerAccessCondition
 
 - type: listing
   id: VendorSalvageWeaponHoloflarePistol

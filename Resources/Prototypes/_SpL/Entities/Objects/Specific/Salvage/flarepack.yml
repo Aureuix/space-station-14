@@ -15,48 +15,56 @@
       slots:
         flare_slot1:
           name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
           whitelist:
             tags:
               - Flare
           priority: 1
         flare_slot2:
           name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
           whitelist:
             tags:
               - Flare
           priority: 1
         flare_slot3:
           name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
           whitelist:
             tags:
               - Flare
           priority: 1
         flare_slot4:
           name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
           whitelist:
             tags:
               - Flare
           priority: 1
         flare_slot5:
           name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
           whitelist:
             tags:
               - Flare
           priority: 1
         flare_slot6:
           name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
           whitelist:
             tags:
               - Flare
           priority: 1
         flare_slot7:
           name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
           whitelist:
             tags:
               - Flare
           priority: 1
         flare_slot8:
           name: flare-pack-slot-component-slot-name-flare
+          startingItem: Flare
           whitelist:
             tags:
               - Flare

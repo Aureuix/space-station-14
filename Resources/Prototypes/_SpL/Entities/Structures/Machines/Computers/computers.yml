@@ -93,7 +93,7 @@
         - map: ["computerLayerScreen"]
           state: eris_control
         - map: ["computerLayerKeys"]
-          state: teleport_key
+          state: telesci_key
         - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
           state: generic_panel_open
     - type: AccessReader
@@ -125,7 +125,7 @@
         - map: ["computerLayerScreen"]
           state: eris_control
         - map: ["computerLayerKeys"]
-          state: teleport_key
+          state: telesci_key
         - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
           state: generic_panel_open
     - type: AccessReader

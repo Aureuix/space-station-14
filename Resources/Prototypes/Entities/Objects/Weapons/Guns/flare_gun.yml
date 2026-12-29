@@ -2,7 +2,7 @@
   name: flare gun
   parent: BaseItem
   id: WeaponFlareGun
-  description: A compact, single-shot pistol that fires shotgun shells. Comes with a safety feature that prevents the user from fitting lethal shells inside.
+  description: A compact, single-shot pistol that fires shotgun shells. Comes with a safety feature that prevents the user from fitting lethal shells inside, and an adapter to allow firing of stick-flares. # SpL
   components:
   - type: RestrictByUserTag
     doestContain:
@@ -30,6 +30,7 @@
           tags: ## TODO: Add a risk of the gun blowing up if using non-light shotgun shells, and then re-enable them.
             ## - ShellShotgun
             - ShellShotgunLight
+            - Flare # SpL
   - type: ContainerContainer
     containers:
       gun_chamber: !type:ContainerSlot
