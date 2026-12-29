@@ -15,3 +15,13 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsCentralCommand ]
+      
+- type: entity # SpL start
+  parent: PlastitaniumAirlock
+  id: PlastitaniumAirlockNanoTrasen
+  suffix: NanoTrasen
+  components:
+    - type: ContainerFill
+      containers:
+        board: [ DoorElectronicsNT ] # SpL end
+

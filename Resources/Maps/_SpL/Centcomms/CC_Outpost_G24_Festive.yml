@@ -42257,18 +42257,13 @@ entities:
       canCollide: False
     - type: InsideEntityStorage
       storage: 6714
-- proto: ClothingBackpackRadioTSF
+- proto: ClothingBackpackRadioCC
   entities:
   - uid: 6721
     components:
-    - type: MetaData
-      name: radio telephone pack
-      desc: A heavy-duty pack, used for telecommunications between personnel.
     - type: Transform
       parent: 1
       pos: -21.46124,51.748688
-    - type: Contraband
-      severity: Unknown
 - proto: ClothingBackpackSatchelCaptain
   entities:
   - uid: 6723
