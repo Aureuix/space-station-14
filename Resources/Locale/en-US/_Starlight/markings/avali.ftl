@@ -25,7 +25,7 @@ marking-AvaliHeadStripeOne = (Type One) Striped Avali Head
 marking-AvaliHeadStripeOne-head_primary = Primary
 marking-AvaliHeadStripeOne-head_secondary = Secondary
 
-marking-AvaliTorsoStripeOne = (Type One) Striped Avali Chest
+marking-AvaliTorsoStripeOne = (Type One) Striped Avali Back
 marking-AvaliTorsoStripeOne-torso_primary = Primary
 marking-AvaliTorsoStripeOne-torso_secondary = Secondary
 
@@ -69,7 +69,7 @@ marking-AvaliHeadTrimOne = (Type One) Trimmed Avali Head
 marking-AvaliHeadTrimOne-head_primary = Primary
 marking-AvaliHeadTrimOne-head_secondary = Secondary
 
-marking-AvaliTorsoTrimOne = (Type One) Trimmed Avali Chest
+marking-AvaliTorsoTrimOne = (Type One) Trimmed Avali Back
 marking-AvaliTorsoTrimOne-torso_primary = Primary
 marking-AvaliTorsoTrimOne-torso_secondary = Secondary
 
@@ -115,7 +115,7 @@ marking-AvaliHeadTrimTwo = (Type Two) Trimmed Avali Head
 marking-AvaliHeadTrimTwo-head_primary = Primary
 marking-AvaliHeadTrimTwo-head_secondary = Secondary
 
-marking-AvaliTorsoTrimTwo = (Type Two) Trimmed Avali Chest
+marking-AvaliTorsoTrimTwo = (Type Two) Trimmed Avali Back
 marking-AvaliTorsoTrimTwo-torso_primary = Primary
 marking-AvaliTorsoTrimTwo-torso_secondary = Secondary
 

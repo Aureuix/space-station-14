@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "By Chrysopoeia (141567442513166336) for the Kin Bin",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "eyes_big",
+      "directions": 4
+    },
+    {
+      "name": "eyes_pupilsup",
+      "directions": 4
+    },
+    {
+      "name": "eyes_pupilsmid",
+      "directions": 4
+    },
+    {
+      "name": "eyes_pupilsdown",
+      "directions": 4
+    },
+	{
+      "name": "head",
+      "directions": 4
+    },
+    {
+      "name": "torso",
+      "directions": 4
+    },
+    {
+      "name": "torso_longer",
+      "directions": 4
+    },
+    {
+      "name": "legs",
+      "directions": 4
+    },
+    {
+      "name": "paws",
+      "directions": 4
+    },
+    {
+      "name": "pads",
+      "directions": 4
+    }
+  ]
+}

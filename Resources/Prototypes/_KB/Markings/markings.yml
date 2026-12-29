@@ -1,0 +1,86 @@
+- type: marking
+  id: AvaliMask
+  bodyPart: Head
+  markingCategory: Head
+  speciesRestriction: [ Avali ]
+  sprites:
+  - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+    state: head
+
+- type: marking
+  id: AvaliEyesBigger
+  bodyPart: Eyes
+  markingCategory: Head
+  coloring:
+    layers:
+      eyes_big:
+        type: !type:EyeColoring
+      eyes_pupilsup:
+        type: !type:EyeColoring
+      eyes_pupilsmid:
+        type:
+          !type:SimpleColoring
+          color: "#000000"
+      eyes_pupilsdown:
+        type:
+          !type:SimpleColoring
+          color: "#000000"
+  speciesRestriction: [ Avali ]
+  sprites:
+    - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+      state: eyes_pupilsup
+    - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+      state: eyes_pupilsmid
+    - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+      state: eyes_pupilsdown
+    - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+      state: eyes_big
+
+- type: marking
+  id: AvaliFluffyChestAlt
+  bodyPart: Chest
+  markingCategory: Chest
+  speciesRestriction: [ Avali ]
+  sprites:
+  - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+    state: torso
+
+- type: marking
+  id: AvaliFluffyChest
+  bodyPart: Chest
+  markingCategory: Chest
+  speciesRestriction: [ Avali ]
+  sprites:
+  - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+    state: torso_longer
+
+- type: marking
+  id: AvaliSocks
+  bodyPart: LLeg
+  markingCategory: Legs
+  speciesRestriction: [ Avali ]
+  sprites:
+  - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+    state: legs
+
+- type: marking
+  id: AvaliPaws
+  bodyPart: RFoot
+  markingCategory: Legs
+  speciesRestriction: [ Avali ]
+  sprites:
+  - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+    state: paws
+  - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+    state: pads
+
+- type: marking
+  id: AvaliTypeOneFixed
+  bodyPart: Chest
+  markingCategory: Chest
+  speciesRestriction: [ Avali ]
+  sprites:
+  - sprite: _Starlight/Mobs/Customization/Avali/avali_stripes_one.rsi
+    state: torso_primary_fixed
+  - sprite: _Starlight/Mobs/Customization/Avali/avali_stripes_one.rsi
+    state: torso_secondary_fixed
