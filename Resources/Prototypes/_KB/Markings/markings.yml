@@ -37,6 +37,64 @@
       state: eyes_big
 
 - type: marking
+  id: AvaliEyesBiggerLeft
+  bodyPart: Eyes
+  markingCategory: Head
+  coloring:
+    layers:
+      lefteye_big:
+        type: !type:EyeColoring
+      lefteye_pupilsup:
+        type: !type:EyeColoring
+      lefteye_pupilsmid:
+        type:
+          !type:SimpleColoring
+          color: "#000000"
+      lefteye_pupilsdown:
+        type:
+          !type:SimpleColoring
+          color: "#000000"
+  speciesRestriction: [ Avali ]
+  sprites:
+    - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+      state: lefteye_pupilsup
+    - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+      state: lefteye_pupilsmid
+    - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+      state: lefteye_pupilsdown
+    - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+      state: lefteye_big
+
+- type: marking
+  id: AvaliEyesBiggerRight
+  bodyPart: Eyes
+  markingCategory: Head
+  coloring:
+    layers:
+      righteye_big:
+        type: !type:EyeColoring
+      righteye_pupilsup:
+        type: !type:EyeColoring
+      righteye_pupilsmid:
+        type:
+          !type:SimpleColoring
+          color: "#000000"
+      righteye_pupilsdown:
+        type:
+          !type:SimpleColoring
+          color: "#000000"
+  speciesRestriction: [ Avali ]
+  sprites:
+    - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+      state: righteye_pupilsup
+    - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+      state: righteye_pupilsmid
+    - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+      state: righteye_pupilsdown
+    - sprite: _KB/Mobs/Customisation/avali_fluffy.rsi
+      state: righteye_big
+
+- type: marking
   id: AvaliFluffyChestAlt
   bodyPart: Chest
   markingCategory: Chest

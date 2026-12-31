@@ -23,7 +23,39 @@
       "name": "eyes_pupilsdown",
       "directions": 4
     },
-	{
+    {
+      "name": "lefteye_big",
+      "directions": 4
+    },
+    {
+      "name": "lefteye_pupilsup",
+      "directions": 4
+    },
+    {
+      "name": "lefteye_pupilsmid",
+      "directions": 4
+    },
+    {
+      "name": "lefteye_pupilsdown",
+      "directions": 4
+    },
+    {
+      "name": "righteye_big",
+      "directions": 4
+    },
+    {
+      "name": "righteye_pupilsup",
+      "directions": 4
+    },
+    {
+      "name": "righteye_pupilsmid",
+      "directions": 4
+    },
+    {
+      "name": "righteye_pupilsdown",
+      "directions": 4
+    },
+	  {
       "name": "head",
       "directions": 4
     },
