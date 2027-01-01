@@ -10,6 +10,16 @@
       
 - type: entity
   parent: BaseSign
+  id: SignGSL
+  name: tech vault sign
+  description: A sign indicating the technology vault.
+  components:
+    - type: Sprite
+      sprite: _SpL/Structures/Wallmounts/signs.rsi
+      state: techvault
+      
+- type: entity
+  parent: BaseSign
   id: SignCap
   name: captain's quarters sign
   description: A sign indicating the captain's quarters, implemented after powerful lobbying groups complained about how hard it was to find on most stations.
