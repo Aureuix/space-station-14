@@ -2,3 +2,8 @@
   parent: [ BaseCircuitboardRecipe, BaseMedicalMachineRecipeCategory ]
   id: ColdplateMachineCircuitboard
   result: ColdplateMachineCircuitboard
+  
+- type: latheRecipe
+  parent: [ BaseCircuitboardRecipe, BaseMedicalMachineRecipeCategory ]
+  id: PyroPodMachineCircuitboard
+  result: PyroPodMachineCircuitboard

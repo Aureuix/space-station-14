@@ -109,6 +109,8 @@
   - AdvancedJetInjector
   - GoldenJug # SL
   - SilverJug # SL
+  - Bloodpack # SpL
+  - OilPack # SpL
 
 - type: latheRecipePack
   id: MedicalBoards
@@ -119,3 +121,5 @@
   - CloningConsoleComputerCircuitboard #Starlight
   - CloningPodMachineCircuitboard #Starlight
   - MedicalScannerMachineCircuitboard #Starlight
+  - ColdplateMachineCircuitboard # SpL
+  - PyroPodMachineCircuitboard # SpL

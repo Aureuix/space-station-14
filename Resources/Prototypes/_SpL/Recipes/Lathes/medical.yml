@@ -31,3 +31,23 @@
     Plasma: 250
     Silver: 100
     Gold: 100
+    
+- type: latheRecipe
+  id: Bloodpack
+  result: Bloodpack1
+  categories:
+    - Tools
+  completetime: 2
+  materials:
+    Plastic: 100
+    Steel: 100
+
+- type: latheRecipe
+  id: OilPack
+  result: OilPack1
+  categories:
+    - Tools
+  completetime: 2
+  materials:
+    Plastic: 100
+    Steel: 100

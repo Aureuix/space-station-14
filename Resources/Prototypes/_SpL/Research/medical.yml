@@ -4,14 +4,44 @@
   icon:
     sprite: _Goobstation/Objects/Specific/Medical/Surgery/omnimed.rsi
     state: omnimed
-  discipline: Medical
+  discipline: Biochemical
   tier: 4
   cost: 10000
   recipeUnlocks:
     - SurgicalMultitool
-  technologyPrerequisites:
-    - CloningSystems
   radioChannels:
     - Command
+    - Security
+    - Medical
+
+- type: technology
+  id: UniversalBloodSynthesis
+  name: research-technology-universal-bloodsynthesis
+  icon:
+    sprite: Resources/Textures/Objects/Specific/Medical/medical.rsi
+    state: bloodpack
+  discipline: Biochemical
+  tier: 3
+  cost: 7500
+  recipeUnlocks:
+    - Bloodpack
+    - OilPack
+  radioChannels:
+    - Medical
+
+- type: technology
+  id: RemoteTissueRepair
+  name: research-technology-remotetissue-repair
+  icon:
+    sprite: _Starlight/Objects/Weapons/Guns/Battery/decloner.rsi
+    state: icon
+  discipline: Biochemical
+  tier: 2
+  cost: 8200
+  recipeUnlocks:
+    - WeaponMedigun
+  technologyPrerequisites:
+    - AutoMenderTech
+  radioChannels:
     - Security
     - Medical

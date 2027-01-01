@@ -2,8 +2,8 @@
   id: EngineeringMatterCompression
   name: research-technology-matter-compression
   icon:
-    sprite: _Starlight/Objects/Tools/cyberling.rsi
-    state: rcd
+    sprite: Objects/Tools/rcd.rsi
+    state: ammo
   discipline: Industrial
   tier: 2
   cost: 6400
