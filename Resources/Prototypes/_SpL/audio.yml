@@ -24,7 +24,7 @@
   id: CentComm
   sound:
     params:
-      volume: -8
+      volume: -10
     collection: AmbienceCentComm
   fadeIn: true
   interruptable: true

@@ -107,7 +107,7 @@
     - type: PointLight
       radius: 2.5
       energy: 1.8
-      color: "#e0da69"
+      color: "#4c86e4"
       castShadows: false
       
 - type: entity
@@ -139,5 +139,5 @@
     - type: PointLight
       radius: 2.5
       energy: 1.8
-      color: "#e0da69"
+      color: "#4c86e4"
       castShadows: false

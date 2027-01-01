@@ -7,6 +7,9 @@
   - type: Sprite
     layers:
     - state: bz # Starlight Edit: purple -> bz
+    - state: HoseAttachment  # SpL
+      visible: false
+      map: [ "enum.GasCanisterVisuals.HoseAttached" ]
   - type: GasCanister
     gasMixture:
       volume: 1000
@@ -106,6 +109,9 @@
   - type: Sprite
     layers:
     - state: nitrium # Starlight Edit: brown -> nitrium
+    - state: HoseAttachment  # SpL
+      visible: false
+      map: [ "enum.GasCanisterVisuals.HoseAttached" ]
   - type: GasCanister
     gasMixture:
       volume: 1000
@@ -157,6 +163,9 @@
   - type: Sprite
     layers:
     - state: pluoxium # Starlight Edit: darkblue -> pluoxium
+    - state: HoseAttachment  # SpL
+      visible: false
+      map: [ "enum.GasCanisterVisuals.HoseAttached" ]
   - type: GasCanister
     gasMixture:
       volume: 1000
@@ -209,6 +218,9 @@
   - type: Sprite
     layers:
     - state: hydrogen # Starlight Edit: white -> hydrogen
+    - state: HoseAttachment  # SpL
+      visible: false
+      map: [ "enum.GasCanisterVisuals.HoseAttached" ]
   - type: GasCanister
     gasMixture:
       volume: 1000
@@ -262,6 +274,9 @@
   - type: Sprite
     layers:
     - state: hyper_noblium # Starlight Edit: nob -> hyper_noblium
+    - state: HoseAttachment  # SpL
+      visible: false
+      map: [ "enum.GasCanisterVisuals.HoseAttached" ]
   - type: GasCanister
     gasMixture:
       volume: 1000
@@ -316,6 +331,9 @@
   - type: Sprite
     layers:
     - state: proto_nitrate
+    - state: HoseAttachment  # SpL
+      visible: false
+      map: [ "enum.GasCanisterVisuals.HoseAttached" ]
   - type: GasCanister
     gasMixture:
       volume: 1000
@@ -371,6 +389,9 @@
   - type: Sprite
     layers:
     - state: zauker
+    - state: HoseAttachment  # SpL
+      visible: false
+      map: [ "enum.GasCanisterVisuals.HoseAttached" ]
   - type: GasCanister
     gasMixture:
       volume: 1000
@@ -427,6 +448,9 @@
   - type: Sprite
     layers:
     - state: halon
+    - state: HoseAttachment  # SpL
+      visible: false
+      map: [ "enum.GasCanisterVisuals.HoseAttached" ]
   - type: GasCanister
     gasMixture:
       volume: 1000
@@ -482,9 +506,11 @@
   name: helium canister
   components:
   - type: Sprite
-
     layers:
     - state: helium
+    - state: HoseAttachment  # SpL
+      visible: false
+      map: [ "enum.GasCanisterVisuals.HoseAttached" ]
   - type: GasCanister
     gasMixture:
       volume: 1000
@@ -543,6 +569,9 @@
   - type: Sprite
     layers:
     - state: anti_noblium # Starlight Edit: antinob -> anti_noblium
+    - state: HoseAttachment  # SpL
+      visible: false
+      map: [ "enum.GasCanisterVisuals.HoseAttached" ]
   - type: GasCanister
     gasMixture:
       volume: 1000
