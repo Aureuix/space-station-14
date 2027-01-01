@@ -6,10 +6,10 @@
   components:
     - type: Sprite
       sprite: _Goobstation/Objects/Specific/Medical/Surgery/e_cautery.rsi
-      state: cautery
+      state: e-cautery-on
     - type: Item
       sprite: _Goobstation/Objects/Specific/Medical/Surgery/e_cautery.rsi
-      storedRotation: 45
+      storedRotation: 135
     - type: MeleeWeapon
       damage:
         types:
@@ -47,8 +47,7 @@
   name: surgical multitool
   id: SurgicalMultitool
   parent: BoneGelBase
-  description: A marvel of modern medical engineering, and the swiss army knife of surgery.
-  suffix: DEBUG
+  description: A marvel of modern medical engineering, and the swiss army knife of surgery. Able to be used for self-modification, in case no medical staff are present and capable.
   components:
     - type: Sprite
       sprite: _Goobstation/Objects/Specific/Medical/Surgery/omnimed.rsi
@@ -91,19 +90,23 @@
 - type: entity
   name: Interdyne surgical multitool
   id: SurgicalMultitoolSyndicate
-  parent: SurgicalMultitool
-  description: A marvel of modern medical engineering, and the swiss army knife of surgery.
-  suffix: DEBUG
+  parent: [SurgicalMultitool, BaseSyndicateContraband]
+  description: An EVIL marvel of modern EVIL medical engineering, and the swiss army knife of EVIL surgery. Able to be used for self-modification, for solo operatives who need a few parts switched out.
   components:
     - type: Sprite
       sprite: _Goobstation/Objects/Specific/Medical/Surgery/omnimed.rsi
       state: evil
     - type: Item
       sprite: _Goobstation/Objects/Specific/Medical/Surgery/omnimed.rsi
-      state: evil
+      inhandVisuals:
+        left:
+          - state: evil-inhand-left
+        right:
+          - state: evil-inhand-right
       size: Small
       shape:
         - 0, 0, 1, 1
+    - type: AllowSelfSurgery
     - type: MeleeWeapon
       damage:
         types:

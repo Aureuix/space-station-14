@@ -10,7 +10,7 @@
       
 - type: entity
   parent: BaseSign
-  id: SignGSL
+  id: SignTechVault
   name: tech vault sign
   description: A sign indicating the technology vault.
   components:

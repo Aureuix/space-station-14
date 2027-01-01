@@ -1,5 +1,8 @@
 uplink-hardsuit-cselite-name = CyberSun Elite Suit
-uplink-hardsuit-cselite-desc =  A suit made by CyberSun's R&D department, who decided to one-up the Gorlex Marauders in the world of advanced hardsuits. Comes with a built in 3 hit shield, no capacity increases.
+uplink-hardsuit-cselite-desc =  A suit made by CyberSun's R&D department, who decided to one-up the Gorlex Marauders in the world of advanced hardsuits. Comes with a built in shield powered by a swappable cell.
+
+uplink-surgical-multitool-name = Surgical Multitool
+uplink-surgical-multitool-desc = A literally cutting-and-bleeding-edge surgical multitool from Interdyne, designed to enable even agents with no friends to self-mod to their hearts' desired. Can also be used for torture.
 
 uplink-satchel-syndicate-name = Syndicate Satchel
 uplink-satchel-syndicate-desc = A lightweight explosion-proof satchel for holding various traitor goods.

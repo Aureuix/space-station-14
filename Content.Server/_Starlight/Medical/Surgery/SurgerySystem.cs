@@ -16,6 +16,7 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
 using Content.Server.Administration.Systems;
 using Content.Shared.Damage.Systems;
+using Content.Shared._SpL.Surgery; // SpL
 
 namespace Content.Server.Starlight.Medical.Surgery;
 // Based on the RMC14.
@@ -32,6 +33,8 @@ public sealed partial class SurgerySystem : SharedSurgerySystem
     [Dependency] private readonly SleepingSystem _sleeping = default!;
 
     private readonly List<EntProtoId> _surgeries = [];
+    private ISawmill _sawmill = default!; // SpL
+    
     public override void Initialize()
     {
         base.Initialize();
@@ -104,10 +107,13 @@ public sealed partial class SurgerySystem : SharedSurgerySystem
             _ui.IsUiOpen(user, SurgeryUIKey.Key, user) ||
             !HasComp<SurgeryTargetComponent>(args.Target)) return;
 
-        if (user == args.Target)
+        if (!TryComp<AllowSelfSurgeryComponent>(ent, out var comp))
         {
-            _popup.PopupEntity("You can't perform surgery on yourself!", user, user);
-            return;
+            if (user == args.Target)
+            {
+                _popup.PopupEntity("You can't perform surgery on yourself!", user, user);
+                return;
+            }
         }
 
         args.Handled = true;
