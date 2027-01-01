@@ -1,0 +1,15 @@
+﻿- type: entity
+  parent: LightReplacer
+  name: bluespace light replacer
+  id: LightReplacerExperimental
+  description: An item which uses magnets to easily replace broken lights. Comes pre-loaded with a bluespace compartment full of more lights than could realistically ever be used. Does not come with adaptive lighting, unfortunately.
+  components:
+    - type: Sprite
+      sprite: Objects/Specific/Janitorial/light_replacer.rsi
+      state: experimental
+    - type: LightReplacer
+      contents:
+        - id: LightTube
+          amount: 999
+        - id: LightBulb
+          amount: 999

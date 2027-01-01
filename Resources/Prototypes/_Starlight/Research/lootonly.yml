@@ -58,6 +58,6 @@
   recipeUnlocks:
   - ScurretCube
   - C4
-  - RCDAmmo
+  # - RCDAmmo # SpL- made it researchable
   radioChannels:
   - Binary

@@ -53,7 +53,7 @@ public abstract partial class SharedSurgerySystem
         if (!_random.Prob(args.SuccessRate))
         {
             if (_net.IsClient) return;
-            _popup.PopupEntity("Because of a careless tool, your hand shook. You need to start this step all over again!", args.User, PopupType.SmallCaution);
+            _popup.PopupEntity("Due to ad-hoc tool usage, you made a mistake. You need to start this step all over again!", args.User, PopupType.SmallCaution); // SpL
             return;
         }
 
@@ -269,7 +269,7 @@ public abstract partial class SharedSurgerySystem
         if (_net.IsServer && TryComp(step, out MetaDataComponent? meta))
         {
             var surgeonName = MetaData(user).EntityName;
-            _popup.PopupEntity($"{surgeonName.ToLower()} starts {meta.EntityName.ToLower()}", part, PopupType.LargeCaution);
+            _popup.PopupEntity($"{surgeonName} starts to {meta.EntityName.ToLower()}", part, PopupType.LargeCaution); // SpL- made gramatically correct, removed forced lowercasing
         }
 
         var duration = stepComp.Duration;

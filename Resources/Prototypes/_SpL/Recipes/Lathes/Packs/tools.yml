@@ -1,0 +1,7 @@
+﻿- type: latheRecipePack
+  id: SpLToolsExperimental
+  recipes:
+    - RCDExperimental
+    - RPDExperimental
+    - RPLDExperimental
+    - LightReplacerExperimental

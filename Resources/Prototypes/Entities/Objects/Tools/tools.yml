@@ -424,7 +424,7 @@
   parent: RCD
   name: experimental RCD
   description: Cyborg-mounted Rapid Construction Device which creates compressed matter on the fly using an internal fabricator.
-  suffix: AutoRecharge
+  suffix: Cyborg, Recharging # SpL
   components:
   - type: LimitedCharges
     maxCharges: 20
@@ -434,12 +434,15 @@
 - type: entity
   id: RCDExperimental
   parent: RCD
-  suffix: Admeme
+  suffix: Recharging # SpL
   name: experimental RCD
   description: A bluespace-enhanced rapid construction device that passively generates its own compressed matter.
   components:
   - type: AutoRecharge
-    rechargeDuration: 1
+    rechargeDuration: 5 # SpL start
+  - type: Sprite 
+    sprite: Objects/Tools/rcd.rsi
+    state: experimental # SpL end 
 
 - type: entity
   name: compressed matter

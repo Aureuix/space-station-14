@@ -151,15 +151,17 @@
   materials:
     Steel: 600
 
-# Starlight edit start - Replaced with speed legs
-#- type: latheRecipe
-#  id: ClothingShoesBootsSpeed
-#  result: ClothingShoesBootsSpeed
-#  completetime: 2
-#  materials:
-#    Steel: 1500
-#    Plastic: 1000
-#    Silver: 500
+- type: latheRecipe
+  id: ClothingShoesBootsSpeed
+  result: ClothingShoesBootsSpeed
+  completetime: 4 # SpL
+  materials:
+    Steel: 1500 # SpL
+    Plastic: 1000 # SpL
+    Glass: 500 # SpL
+    Silver: 500 # SpL
+    Gold: 250 # SpL
+    Uranium: 100 # SpL
 #Starlight edit end
 
 - type: latheRecipe

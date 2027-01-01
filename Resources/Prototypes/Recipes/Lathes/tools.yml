@@ -128,8 +128,9 @@
   id: RCDAmmo
   result: RCDAmmo
   materials:
-    Steel: 500
-    Plastic: 250
+    Steel: 250 # SpL
+    Glass: 250 # SpL
+    Plastic: 250 # SpL
 
 - type: latheRecipe
   parent: BaseBigToolRecipe

@@ -237,6 +237,7 @@
     - Equipment
     - StarlightProtolatheLootable # Starlight start
     - StarlightScienceWeapons
+    - SpLToolsExperimental # SpL
   - type: EmagLatheRecipes
     emagDynamicPacks:
     - StarlightSurgeryDynamic

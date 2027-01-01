@@ -1,0 +1,15 @@
+﻿- type: technology
+  id: SpeedBoots
+  name: research-technology-speed-boots
+  icon:
+    sprite: Clothing/Shoes/Boots/speedboots.rsi
+    state: icon
+  discipline: Experimental
+  tier: 4
+  cost: 10000
+  recipeUnlocks:
+    - ClothingShoesBootsSpeed
+  technologyPrerequisites:
+    - QuantumFiberWeaving
+  radioChannels:
+    - Command

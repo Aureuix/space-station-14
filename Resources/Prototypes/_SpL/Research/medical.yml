@@ -1,0 +1,17 @@
+﻿- type: technology
+  id: SurgicalCompaction
+  name: research-technology-surgical-compaction
+  icon:
+    sprite: _Goobstation/Objects/Specific/Medical/Surgery/omnimed.rsi
+    state: omnimed
+  discipline: Medical
+  tier: 4
+  cost: 10000
+  recipeUnlocks:
+    - SurgicalMultitool
+  technologyPrerequisites:
+    - CloningSystems
+  radioChannels:
+    - Command
+    - Security
+    - Medical
