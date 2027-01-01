@@ -998,7 +998,7 @@
   parent: RPD
   name: experimental RPD
   description: Cyborg-mounted Rapid Piping Device which creates compressed matter on the fly using an internal fabricator.
-  suffix: AutoRecharge
+  suffix: Cyborg, Recharging # SpL
   components:
   - type: LimitedCharges
     maxCharges: 20
@@ -1008,12 +1008,15 @@
 - type: entity
   id: RPDExperimental
   parent: RPD
-  suffix: Admeme
+  suffix: Recharging # SpL
   name: experimental RPD
   description: A bluespace-enhanced rapid piping device that passively generates its own compressed matter.
   components:
   - type: AutoRecharge
-    rechargeDuration: 1
+    rechargeDuration: 5 # SpL start
+  - type: Sprite
+    sprite: _Starlight/Objects/Tools/rpd.rsi
+    state: experimental # SpL end 
 
 # =============================================================================
 # RPLD (Rapid Plumbing Device) - places plumbing ducts and machines
@@ -1064,8 +1067,8 @@
   id: RPLDRecharging
   parent: RPLD
   name: experimental RPLD
-  description: Cyborg-mounted Rapid Plumbing Device which creates compressed matter on the fly using an internal fabricator.
-  suffix: AutoRecharge
+  description: Cyborg-mounted rapid plumbing device which creates compressed matter on the fly using an internal fabricator. # SpL
+  suffix: Cyborg, Recharging # SpL
   components:
   - type: LimitedCharges
     maxCharges: 20
@@ -1075,12 +1078,15 @@
 - type: entity
   id: RPLDExperimental
   parent: RPLD
-  suffix: Admeme
+  suffix: Recharging # SpL
   name: experimental RPLD
   description: A bluespace-enhanced rapid plumbing device that passively generates its own compressed matter.
   components:
   - type: AutoRecharge
-    rechargeDuration: 1
+    rechargeDuration: 5 # SpL start
+  - type: Sprite
+    sprite: _Starlight/Objects/Tools/rpld.rsi
+    state: experimental # SpL end 
 
 - type: entity
   id: RCDXeno

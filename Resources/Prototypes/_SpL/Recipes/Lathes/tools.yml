@@ -1,0 +1,54 @@
+﻿- type: latheRecipe
+  parent: BaseToolRecipe
+  id: RCDExperimental
+  result: RCDExperimental
+  completetime: 6
+  materials:
+    Steel: 1000
+    Plastic: 300
+    Glass: 300
+    Plasma: 300
+    Silver: 250
+    Gold: 100
+    BluespaceCrystal: 100
+
+- type: latheRecipe
+  parent: BaseToolRecipe
+  id: RPLDExperimental
+  result: RPLDExperimental
+  completetime: 6
+  materials:
+    Steel: 1000
+    Plastic: 300
+    Glass: 300
+    Plasma: 300
+    Silver: 250
+    Gold: 100
+    BluespaceCrystal: 100
+    
+- type: latheRecipe
+  parent: BaseToolRecipe
+  id: RPDExperimental
+  result: RPDExperimental
+  completetime: 6
+  materials:
+    Steel: 1000
+    Plastic: 300
+    Glass: 300
+    Plasma: 300
+    Silver: 250
+    Gold: 100
+    BluespaceCrystal: 100
+    
+- type: latheRecipe
+  parent: BaseToolRecipe
+  id: LightReplacerExperimental
+  result: LightReplacerExperimental
+  completetime: 6
+  materials:
+    Steel: 300
+    Plastic: 300
+    Glass: 300
+    Silver: 100
+    Gold: 100
+    BluespaceCrystal: 100

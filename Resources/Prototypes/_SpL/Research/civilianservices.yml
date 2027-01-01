@@ -1,0 +1,16 @@
+﻿- type: technology
+  id: BluespaceLightReplacersTech
+  name: research-technology-bluespace-lightreplacers
+  icon:
+    sprite: Objects/Specific/Janitorial/light_replacer.rsi
+    state: experimental
+  discipline: CivilianServices
+  tier: 3
+  cost: 10000
+  recipeUnlocks:
+    - LightReplacerExperimental
+  technologyPrerequisites:
+    - QuantumFiberWeaving
+  radioChannels:
+    - Command
+    - Service

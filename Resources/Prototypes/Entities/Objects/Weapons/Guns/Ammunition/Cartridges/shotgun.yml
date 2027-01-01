@@ -173,11 +173,12 @@
   - type: SolutionContainerManager
     solutions:
       ammo:
+        maxVol: 6
         reagents:
         - ReagentId: Nocturine #🌟Starlight🌟
-          Quantity: 5
+          Quantity: 6 # SpL
   - type: SolutionTransfer
-    maxTransferAmount: 3.5
+    maxTransferAmount: 6 # SpL
 
 - type: entity
   parent: [ BaseShellShotgun, BaseSecurityContraband ]

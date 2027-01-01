@@ -137,9 +137,12 @@
   - type: SolutionContainerManager
     solutions:
       ammo:
-        maxVol: 15
+        maxVol: 6 # SpL
+        reagents:
+          - ReagentId: Nocturine # SpL
+            Quantity: 6
   - type: SolutionInjectOnProjectileHit
-    transferAmount: 15
+    transferAmount: 6 # SpL
     solution: ammo
 
 - type: entity

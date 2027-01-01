@@ -128,6 +128,21 @@
   - type: Implanter
     currentMode: Inject
     implantOnly: true
+    
+- type: entity # SpL start
+  id: BaseImplantOnlyImplanterNT
+  parent: BaseImplantOnlyImplanter
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Objects/Specific/Medical/nt_implanter.rsi
+    state: implanter0
+    layers:
+      - state: implanter0
+        map: [ "implantFull" ]
+        visible: true
+      - state: implanter1
+        map: [ "implantOnly" ] # SpL end
 
 - type: entity
   id: BaseImplantOnlyImplanterSyndi
@@ -318,7 +333,7 @@
 - type: entity
   id: MindShieldImplanter
   name: mindshield implanter
-  parent: BaseImplantOnlyImplanter
+  parent: BaseImplantOnlyImplanterNT # SpL
   components:
   - type: Implanter
     implant: MindShieldImplant
@@ -328,7 +343,7 @@
 - type: entity
   id: RadioImplanterCentcomm
   name: centcomm radio implanter
-  parent: BaseImplantOnlyImplanter
+  parent: BaseImplantOnlyImplanterNT # SpL
   components:
   - type: Implanter
     implant: RadioImplantCentcomm
@@ -336,7 +351,7 @@
 - type: entity
   id: DeathRattleImplanterCentcomm
   name: centcomm death rattle implanter
-  parent: BaseImplantOnlyImplanter
+  parent: BaseImplantOnlyImplanterNT # SpL
   components:
   - type: Implanter
     implant: DeathRattleImplantCentcomm

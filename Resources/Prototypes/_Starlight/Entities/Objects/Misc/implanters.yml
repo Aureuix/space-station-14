@@ -106,7 +106,7 @@
 - type: entity
   id: TSFMindShieldImplanter
   name: TSF mindshield implanter
-  parent: MindShieldImplanter
+  parent: BaseImplantOnlyImplanter # SpL
   components:
   - type: Implanter
     implant: TSFMindShieldImplant
@@ -122,7 +122,7 @@
 - type: entity
   id: BluespaceImplanter
   name: bluespace implanter
-  parent: BaseImplantOnlyImplanter
+  parent: BaseImplantOnlyImplanterNT # SpL
   components:
     - type: Implanter
       implant: BluespaceImplant

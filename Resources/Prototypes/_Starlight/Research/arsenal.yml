@@ -206,8 +206,9 @@
     state: base
   discipline: Arsenal
   tier: 4
-  cost: 5000
+  cost: 10000  # SpL
   recipeUnlocks:
   - ScanGateMachineCircuitboard
   radioChannels:
   - Security
+  - Command # SpL

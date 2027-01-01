@@ -33,6 +33,7 @@
   recipeUnlocks:
   - GoldenJug
   - SilverJug
+  - ColdplateMachineCircuitboard # SpL
   radioChannels:
   - Medical
 
@@ -160,6 +161,7 @@
   recipeUnlocks:
   - StasisBedMachineCircuitboard
   - CryoPodMachineCircuitboard
+  - PyroPodMachineCircuitboard # SpL
   - CryostasisBeaker
   - SyringeCryostasis
   radioChannels:

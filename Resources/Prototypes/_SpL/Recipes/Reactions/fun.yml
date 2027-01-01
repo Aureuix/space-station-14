@@ -1,0 +1,9 @@
+﻿- type: reaction
+  id: StellibininExtract
+  reactants:
+    Stellibinin:
+      amount: 1
+    Sugar:
+      amount: 10
+  products:
+    StellibininExtract: 10

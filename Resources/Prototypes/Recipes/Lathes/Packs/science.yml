@@ -31,7 +31,7 @@
   recipes:
   - ClothingShoesBootsMagSci
   - ClothingShoesBootsMoon
-  #- ClothingShoesBootsSpeed # Starlight edit - replaced with speed legs
+  - ClothingShoesBootsSpeed # Starlight edit - replaced with speed legs # SpL edit- unreplaced lol
   - ClothingShoesBootsJump
   - ClothingBackpackHolding
   - ClothingBackpackSatchelHolding

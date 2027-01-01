@@ -23,6 +23,9 @@
   - BoneSetterAdvanced
   - RetractorAdvanced
   - HemostatAdvanced
+  - CauteryAdvanced # SpL
+  - DrillAdvanced # SpL
+  - SurgicalMultitool # SpL
 
 #
 

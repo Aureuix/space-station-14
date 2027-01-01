@@ -1,0 +1,53 @@
+﻿- type: latheRecipe
+  id: CauteryAdvanced
+  result: CauteryAdvanced
+  categories:
+    - Surgery
+  completetime: 5
+  materials:
+    Steel: 500
+    Plastic: 100
+    
+- type: latheRecipe
+  id: DrillAdvanced
+  result: DrillAdvanced
+  categories:
+    - Surgery
+  completetime: 5
+  materials:
+    Steel: 500
+    Plastic: 100
+    
+- type: latheRecipe
+  id: SurgicalMultitool
+  result: SurgicalMultitool
+  categories:
+    - Surgery
+  completetime: 10
+  materials:
+    Steel: 500
+    Glass: 500
+    Plastic: 500
+    Plasma: 250
+    Silver: 100
+    Gold: 100
+    
+- type: latheRecipe
+  id: Bloodpack
+  result: Bloodpack1
+  categories:
+    - Tools
+  completetime: 2
+  materials:
+    Plastic: 100
+    Steel: 100
+
+- type: latheRecipe
+  id: OilPack
+  result: OilPack1
+  categories:
+    - Tools
+  completetime: 2
+  materials:
+    Plastic: 100
+    Steel: 100

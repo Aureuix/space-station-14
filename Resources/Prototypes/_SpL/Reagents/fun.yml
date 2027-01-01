@@ -1,0 +1,18 @@
+﻿- type: reagent
+  id: StellibininExtract
+  name: reagent-name-stellibinin-extract
+  group: Medicine
+  desc: reagent-desc-stellibinin-extract
+  physicalDesc: reagent-physical-desc-starry
+  flavor: medicine
+  color: "#472b77"
+  plantMetabolism:
+    - !type:PlantAdjustToxins
+      amount: -1
+  metabolisms:
+    Medicine:
+      metabolismRate: 0.01
+      effects:
+        - !type:AdjustReagent
+          reagent: Theobromine
+          amount: -10

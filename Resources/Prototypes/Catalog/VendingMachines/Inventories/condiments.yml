@@ -13,6 +13,7 @@
     FoodCondimentPacketSoy: 5
     FoodCondimentPacketSugar: 5
     FoodCondimentPacketCornoil: 5
+    FoodCondimentPacketStelliExtract: 5 # SpL
     ForkPlastic: 10
     SpoonPlastic: 10
     KnifePlastic: 10

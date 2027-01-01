@@ -47,6 +47,9 @@
     DrinkSakeBottleFull: 3
     DrinkBeerCan: 5
     DrinkWineCan: 5
+    FoodCondimentPacketStelliExtract: 8 # SpL
+    FoodCondimentPacketAstrotame: 8 # SpL
+    FoodCondimentPacketSugar: 8 # SpL
   contrabandInventory:
     ChemistryBottleEthanol: 3
     DrinkBottleOfNothingFull: 1

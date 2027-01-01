@@ -1,0 +1,138 @@
+﻿- type: entity
+  name: advanced cautery
+  id: CauteryAdvanced
+  parent: Cautery
+  description: Powered with a superhot jet that cauterises near instantly. This is practically a medical blowtorch.
+  components:
+    - type: Sprite
+      sprite: _Goobstation/Objects/Specific/Medical/Surgery/e_cautery.rsi
+      state: e-cautery-on
+    - type: Item
+      sprite: _Goobstation/Objects/Specific/Medical/Surgery/e_cautery.rsi
+      storedRotation: 135
+    - type: MeleeWeapon
+      damage:
+        types:
+          Heat: 10
+      soundHit:
+        path: /Audio/Effects/lightburn.ogg
+    - type: SurgeryTool
+    - type: Cautery
+      speed: 0.6
+        
+- type: entity
+  name: advanced drill
+  id: DrillAdvanced
+  parent: Drill
+  description: A sharper, faster medical drill.
+  components:
+    - type: Sprite
+      sprite: _Goobstation/Objects/Specific/Medical/Surgery/drill.rsi
+      state: drill
+    - type: Item
+      sprite: _Goobstation/Objects/Specific/Medical/Surgery/drill.rsi
+      shape:
+        - 0,0,1,0
+        - 1,1,1,1
+    - type: MeleeWeapon
+      damage:
+        types:
+          Piercing: 12
+      soundHit:
+        path: /Audio/Items/drill_hit.ogg
+    - type: SurgicalDrill
+      speed: 0.6
+      
+- type: entity
+  name: surgical multitool
+  id: SurgicalMultitool
+  parent: BoneGelBase
+  description: A marvel of modern medical engineering, and the swiss army knife of surgery. Able to be used for self-modification, in case no medical staff are present and capable.
+  components:
+    - type: Sprite
+      sprite: _Goobstation/Objects/Specific/Medical/Surgery/omnimed.rsi
+      state: omnimed
+    - type: Item
+      sprite: _Goobstation/Objects/Specific/Medical/Surgery/omnimed.rsi
+      size: Small
+      shape:
+        - 0, 0, 1, 1
+    - type: MeleeWeapon
+      damage:
+        types:
+          Piercing: 4
+          Heat: 4
+          Slash: 4
+      soundHit:
+        path: /Audio/Items/drill_hit.ogg
+    - type: SurgeryTool
+    - type: Scalpel
+      speed: 0.8
+    - type: Cautery
+      speed: 0.8
+    - type: SurgicalDrill
+      speed: 0.8
+    - type: Hemostat
+      speed: 0.8
+    - type: Retractor
+      speed: 0.8
+    - type: BoneSaw
+      speed: 0.8
+    - type: BoneSetter
+      speed: 0.8
+    - type: SolutionRegeneration
+      solution: container
+      generated:
+        reagents:
+          - ReagentId: BoneGel
+            Quantity: 1
+            
+- type: entity
+  name: Interdyne surgical multitool
+  id: SurgicalMultitoolSyndicate
+  parent: [SurgicalMultitool, BaseSyndicateContraband]
+  description: An EVIL marvel of modern EVIL medical engineering, and the swiss army knife of EVIL surgery. Able to be used for self-modification, for solo operatives who need a few parts switched out.
+  components:
+    - type: Sprite
+      sprite: _Goobstation/Objects/Specific/Medical/Surgery/omnimed.rsi
+      state: evil
+    - type: Item
+      sprite: _Goobstation/Objects/Specific/Medical/Surgery/omnimed.rsi
+      inhandVisuals:
+        left:
+          - state: evil-inhand-left
+        right:
+          - state: evil-inhand-right
+      size: Small
+      shape:
+        - 0, 0, 1, 1
+    - type: AllowSelfSurgery
+    - type: MeleeWeapon
+      damage:
+        types:
+          Piercing: 6
+          Heat: 6
+          Slash: 6
+      soundHit:
+        path: /Audio/Items/drill_hit.ogg
+    - type: SurgeryTool
+    - type: Scalpel
+      speed: 0.6
+    - type: Cautery
+      speed: 0.6
+    - type: SurgicalDrill
+      speed: 0.6
+    - type: Hemostat
+      speed: 0.6
+    - type: Retractor
+      speed: 0.6
+    - type: BoneSaw
+      speed: 0.6
+    - type: BoneSetter
+      speed: 0.6
+    - type: SolutionRegeneration
+      solution: container
+      generated:
+        reagents:
+          - ReagentId: BoneGel
+            Quantity: 1

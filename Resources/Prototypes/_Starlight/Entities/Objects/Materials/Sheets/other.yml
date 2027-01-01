@@ -28,6 +28,7 @@
   - type: Tag
     tags:
     - Document
+    - Paper # SpL
 
 - type: entity
   parent: SheetPrinter
