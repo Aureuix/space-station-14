@@ -9,6 +9,8 @@ using Content.Shared.Mobs;
 using Content.Shared.Toggleable;
 using Content.Shared.Wagging;
 using Robust.Shared.Prototypes;
+using Content.Server.Administration.Commands;
+using System.Linq;
 
 namespace Content.Server.Wagging;
 
@@ -43,6 +45,9 @@ public sealed class WaggingSystem : EntitySystem
 
     private void OnWaggingShutdown(EntityUid uid, WaggingComponent component, ComponentShutdown args)
     {
+        // So it doesn't just keep wagging when the comp's VV'd
+        if (component.Wagging)
+            TryToggleWagging(uid, component);
         _actions.RemoveAction(uid, component.ActionEntity);
     }
 
@@ -71,27 +76,38 @@ public sealed class WaggingSystem : EntitySystem
         if (markings.Count == 0)
             return false;
 
-        wagging.Wagging = !wagging.Wagging;
-
-        // starlight start
+        // starlight start, rewritten/fixed for Kin Bin
         string? target;
-        if (wagging.Wagging)
+        if (!wagging.Wagging)
         {
-            _starlightMarking.TryGetWaggingId(markings[0].MarkingId, out target);
+            if (!_starlightMarking.TryGetWaggingId(markings[0].MarkingId, out target))
+            {
+                Log.Error($"{markings[0].MarkingId} doesn't have a wagging variant!");
+                return false;
+            }
+            wagging.BaseMarking = markings[0].MarkingId;
+            wagging.BaseColors = (List<Color>)markings[0].MarkingColors;
+
+            _humanoidAppearance.SetMarkingId(uid, MarkingCategories.Tail, 0, target, humanoid: humanoid);
+
+            // Because otherwise the tip will always be white if it's a single-color marking
+            if (wagging.BaseColors.Count < markings[0].MarkingColors.Count)
+            {
+                List<Color> expand = wagging.BaseColors.ToList<Color>();
+                while (expand.Count <= markings[0].MarkingColors.Count)
+                {
+                    expand.Add(expand.Last());
+                }
+                _humanoidAppearance.SetMarkingColor(uid, MarkingCategories.Tail, 0, expand);
+            }
         }
         else
         {
-            _starlightMarking.TryGetStaticId(markings[0].MarkingId, out target);
+            _humanoidAppearance.SetMarkingId(uid, MarkingCategories.Tail, 0, wagging.BaseMarking, humanoid: humanoid);
+            _humanoidAppearance.SetMarkingColor(uid, MarkingCategories.Tail, 0, wagging.BaseColors);
         }
 
-        if (target == null)
-        {
-            Log.Error($"Unable to find corresponding wagging or static ID for {markings[0].MarkingId}?");
-            return false;
-        }
-
-        _humanoidAppearance.SetMarkingId(uid, MarkingCategories.Tail, 0, target,
-            humanoid: humanoid);
+        wagging.Wagging = !wagging.Wagging;
         // starlight end
 
         return true;

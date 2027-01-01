@@ -28,4 +28,7 @@ public sealed partial class WaggingComponent : Component
     /// </summary>
     [DataField]
     public bool Wagging = false;
+
+    public string BaseMarking = "";
+    public List<Color> BaseColors = new List<Color>();
 }
