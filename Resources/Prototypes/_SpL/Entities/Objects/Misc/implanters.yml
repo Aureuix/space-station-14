@@ -9,7 +9,7 @@
 - type: entity
   id: SyndicateMindshieldImplanter
   name: syndicate mindshield implanter
-  parent: MindShieldImplanter
+  parent: BaseImplantOnlyImplanter
   components:
     - type: Item
       sprite: Objects/Specific/Medical/syndi_implanter.rsi

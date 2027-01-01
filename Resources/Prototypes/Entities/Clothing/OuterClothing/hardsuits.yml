@@ -483,9 +483,9 @@
   description: A special suit that protects against hazardous, low pressure environments. Built with lightweight materials for easier movement.
   components:
   - type: Sprite
-    sprite: Clothing/OuterClothing/Hardsuits/medical.rsi
+    sprite: _Goobstation/Clothing/OuterClothing/Hardsuits/chronolegioneer.rsi # SpL
   - type: Clothing
-    sprite: Clothing/OuterClothing/Hardsuits/medical.rsi
+    sprite: _Goobstation/Clothing/OuterClothing/Hardsuits/chronolegioneer.rsi # SpL
   - type: PressureProtection
     highPressureMultiplier: 0.3
     lowPressureMultiplier: 1000
