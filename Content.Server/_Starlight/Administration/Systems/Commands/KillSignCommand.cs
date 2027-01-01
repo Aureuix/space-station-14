@@ -251,7 +251,7 @@ public sealed class KillSignCommand : ToolshedCommand
     public EntityUid Admin([PipedArgument] EntityUid uid)
     {
         var comp = EnsureComp<KillSignComponent>(uid);
-        comp.Sprite = new SpriteSpecifier.Rsi(new ResPath(SpLContentPath), "admin");
+        comp.Sprite = new SpriteSpecifier.Rsi(new ResPath(SLContentPath), "admin");
         EntityManager.Dirty(uid, comp);
         return uid;
     }
