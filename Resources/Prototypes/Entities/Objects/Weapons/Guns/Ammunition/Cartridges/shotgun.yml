@@ -175,9 +175,9 @@
       ammo:
         reagents:
         - ReagentId: Nocturine #🌟Starlight🌟
-          Quantity: 5
+          Quantity: 6 # SpL
   - type: SolutionTransfer
-    maxTransferAmount: 3.5
+    maxTransferAmount: # SpL
 
 - type: entity
   parent: [ BaseShellShotgun, BaseSecurityContraband ]
