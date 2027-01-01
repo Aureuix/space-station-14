@@ -675,6 +675,7 @@
   id: VulpTailFox3
   bodyPart: Tail
   markingCategory: Tail
+  waggingId: WolfTailAnimated # SpL
   speciesRestriction: [Vulpkanin, Kitsune] #Spectra: Add kitsune
   sprites:
     - sprite: _Starlight/Mobs/Customization/vulpkanin/tail_markings.rsi
@@ -704,6 +705,7 @@
   id: VulpTailFluffy
   bodyPart: Tail
   markingCategory: Tail
+  waggingId: WolfTailAnimated # SpL
   speciesRestriction: [Vulpkanin, Kitsune] #Spectra: Add kitsune
   sprites:
     - sprite: _Starlight/Mobs/Customization/vulpkanin/tail_markings.rsi
@@ -749,6 +751,16 @@
     - sprite: _Starlight/Mobs/Customization/vulpkanin/tail_markings.rsi
       state: skunk-top
 
+- type: marking
+  id: ExtraFluffyTail
+  bodyPart: Tail
+  markingCategory: Tail
+  waggingId: WolfTailAnimated # SpL
+  speciesRestriction: [Vulpkanin]
+  sprites:
+    - sprite: _Starlight/Mobs/Customization/vulpkanin/tail_markings.rsi
+      state: fluffy_tail_ex
+    
 # Body Markings (Chest)
 - type: marking
   id: VulpBellyCrest
@@ -1115,13 +1127,3 @@
   sprites:
     - sprite: _Starlight/Mobs/Customization/vulpkanin/facial_hair.rsi
       state: kita
-
-- type: marking
-  id: ExtraFluffyTail
-  bodyPart: Tail
-  markingCategory: Tail
-  staticId: WolfTail
-  speciesRestriction: [Vulpkanin]
-  sprites:
-    - sprite: _Starlight/Mobs/Customization/vulpkanin/tail_markings.rsi
-      state: fluffy_tail_ex
