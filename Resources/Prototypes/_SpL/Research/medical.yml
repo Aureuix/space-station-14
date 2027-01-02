@@ -18,7 +18,7 @@
   id: UniversalBloodSynthesis
   name: research-technology-universal-bloodsynthesis
   icon:
-    sprite: Resources/Textures/Objects/Specific/Medical/medical.rsi
+    sprite: Objects/Specific/Medical/medical.rsi
     state: bloodpack
   discipline: Biochemical
   tier: 3
